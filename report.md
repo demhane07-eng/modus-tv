@@ -1,16 +1,15 @@
-# Kanal hesabatı — 2026-11-28
+# Kanal hesabatı — 2026-11-29
 
-İşləyən: **459** · bu gün işləməyən: **223** · ehtiyat linklər: **380** · bir neçə keyfiyyətdə: **127**
+İşləyən: **459** · bu gün işləməyən: **223** · ehtiyat linklər: **380** · bir neçə keyfiyyətdə: **129**
 
 | Siyahı | İşləyən |
 |---|---|
-| Azərbaycan | 7 |
-| Türkiyə | 136 |
-| Rusiya | 316 |
+| Azərbaycan | 8 |
+| Türkiyə | 140 |
+| Rusiya | 311 |
 
 ## Bu gün işləməyənlər (sabah yenidən yoxlanılacaq)
 
-- Baku TV (Azərbaycan)
 - CBC Sport (Azərbaycan)
 - Mədəniyyət TV Ⓢ (Azərbaycan)
 - Xəzər Xəbər (Azərbaycan)
@@ -22,7 +21,6 @@
 - Amedia Hit (Rusiya)
 - Amedia Premium (Rusiya)
 - Arktika 24 (Rusiya)
-- Astrahan 24 (Rusiya)
 - BRIDGE Classic (Rusiya)
 - BRIDGE Dance (Rusiya)
 - BRIDGE Deluxe (Rusiya)
@@ -57,6 +55,7 @@
 - City Eden TV (Rusiya)
 - City Eden TeleNovella (Rusiya)
 - Classic Music (Rusiya)
+- Crimea 24 (Rusiya)
 - Detskoe kino (Rusiya)
 - Detvora+ (Rusiya)
 - Dikaya okhota HD (Rusiya)
@@ -89,6 +88,7 @@
 - Legendarnyy 24 (Rusiya)
 - LenTV24 (Rusiya)
 - Live Music Channel HD (Rusiya)
+- Lugansk 24 (Rusiya)
 - Match! Arena (Rusiya)
 - Match! Boets (Rusiya)
 - Match! Igra (Rusiya)
@@ -102,6 +102,8 @@
 - Muzhskoe kino (Rusiya)
 - Muzyka Live (Rusiya)
 - NTS (Rusiya)
+- NTV Law (Rusiya)
+- NTV Stil zhizn (Rusiya)
 - Nash Kinopokaz HD (Rusiya)
 - Nashe HD (Rusiya)
 - Nashe muzhskoe HD (Rusiya)
@@ -112,6 +114,7 @@
 - Ostrosyuzhetnoye HD (Rusiya)
 - Patriot (Rusiya)
 - Perviy Krymskiy (Rusiya)
+- Pervyy Respublikanskiy (Rusiya)
 - Poehali! (Rusiya)
 - Premialnoe HD (Rusiya)
 - Pro Lyubov (Rusiya)
@@ -136,6 +139,7 @@
 - Start Triumf (Rusiya)
 - TV 21 International (Rusiya)
 - TVK (Rusiya)
+- Tavriya (Rusiya)
 - Teatr (Rusiya)
 - Teleputeshestviya (Rusiya)
 - Tochka TV (Rusiya)
@@ -158,6 +162,7 @@
 - Volgograd 24 (Rusiya)
 - Vostok 24 (Rusiya)
 - Yalta TV (Rusiya)
+- Za! TV (Rusiya)
 - Zapad 24 (Rusiya)
 - Zhivaya priroda (Rusiya)
 - Zhivi! (Rusiya)
@@ -185,7 +190,6 @@
 - Смотрим: Тайны (Rusiya)
 - Спас Ⓢ (Rusiya)
 - Тольятти 24 (Rusiya)
-- Якутия 24 (Rusiya)
 - ATV Avrupa (Türkiyə)
 - Al-Rafidain TV (Türkiyə)
 - Altas TV (Türkiyə)
@@ -208,7 +212,6 @@
 - Kanal Hayat (Türkiyə)
 - Line TV (Türkiyə)
 - MTurk TV (Türkiyə)
-- Med Muzik (Türkiyə)
 - MovieSmart Turk (Türkiyə)
 - National Geographic Wild (Türkiyə)
 - Natural TV (Türkiyə)
@@ -220,14 +223,11 @@
 - TRT 2 (Türkiyə)
 - TRT Belgesel (Türkiyə)
 - TRT Cocuk (Türkiyə)
-- TRT Genc (Türkiyə)
 - TRT Spor (Türkiyə)
 - TRT Spor 2 Ⓖ (Türkiyə)
 - TV 1 (Türkiyə)
-- TV 42 (Türkiyə)
 - TV 52 (Türkiyə)
 - TVNET (Türkiyə)
-- Tele 1 (Türkiyə)
 - TurkHaber TV (Türkiyə)
 - Turksat Tanitim (Türkiyə)
 - Ulke TV (Türkiyə)

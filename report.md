@@ -1,23 +1,24 @@
-# Kanal hesabatı — 2026-12-04
+# Kanal hesabatı — 2026-12-05
 
-İşləyən: **434** · bu gün işləməyən: **246** · ehtiyat linklər: **347** · bir neçə keyfiyyətdə: **144**
+İşləyən: **454** · bu gün işləməyən: **226** · ehtiyat linklər: **355** · bir neçə keyfiyyətdə: **143**
 
 | Siyahı | İşləyən |
 |---|---|
-| Azərbaycan | 8 |
+| Azərbaycan | 6 |
 | Türkiyə | 139 |
-| Rusiya | 287 |
+| Rusiya | 309 |
 
 ## Bu gün işləməyənlər (sabah yenidən yoxlanılacaq)
 
+- Baku TV (Azərbaycan)
 - CBC Sport (Azərbaycan)
+- KN Music TV (Azərbaycan)
 - Mədəniyyət TV Ⓢ (Azərbaycan)
 - Xəzər Xəbər (Azərbaycan)
 - İctimai TV Ⓢ (Azərbaycan)
 - .black (Rusiya)
 - .sci-fi (Rusiya)
 - 15+ Music (Rusiya)
-- 6 TV Gorlovka (Rusiya)
 - Afontovo (Rusiya)
 - Amedia Hit (Rusiya)
 - Amedia Premium (Rusiya)
@@ -37,33 +38,15 @@
 - Blokbaster HD (Rusiya)
 - Bober (Rusiya)
 - Boks TV (Rusiya)
-- Bollywood HD (Rusiya)
 - Che! (Rusiya)
-- City Eden AutoGid (Rusiya)
-- City Eden Birma Play (Rusiya)
-- City Eden Classic Music (Rusiya)
-- City Eden KinoAction (Rusiya)
-- City Eden KinoArt (Rusiya)
-- City Eden KinoAsia (Rusiya)
 - City Eden KinoDetektiv (Rusiya)
-- City Eden KinoDok (Rusiya)
-- City Eden KinoDrama (Rusiya)
-- City Eden KinoFantastika (Rusiya)
-- City Eden KinoKlassika (Rusiya)
-- City Eden KinoKomediya (Rusiya)
-- City Eden KinoMistika (Rusiya)
 - City Eden KinoSemya (Rusiya)
-- City Eden MedZdrav (Rusiya)
-- City Eden Play (Rusiya)
-- City Eden Recepty Gurmana (Rusiya)
-- City Eden Sirtaki TV (Rusiya)
-- City Eden TV (Rusiya)
-- City Eden TeleNovella (Rusiya)
 - Classic Music (Rusiya)
 - Detskoe kino (Rusiya)
 - Detvora+ (Rusiya)
 - Dikaya okhota HD (Rusiya)
 - Dikaya rybalka HD (Rusiya)
+- Dikij (Rusiya)
 - Discovery Channel (Rusiya)
 - DocuBox Russia (Rusiya)
 - Dom kino Premium (Rusiya)
@@ -90,11 +73,9 @@
 - Istoriya (Rusiya)
 - KHL (Rusiya)
 - KTOKUDA (Rusiya)
-- KVN TV (Rusiya)
 - Kino 24 (Rusiya)
 - KinoSat (Rusiya)
 - Kinokomedija (Rusiya)
-- Kinoseriya (Rusiya)
 - Komedia (Rusiya)
 - Komediynoe HD (Rusiya)
 - Kto est kto (Rusiya)
@@ -183,7 +164,6 @@
 - Vera 24 (Rusiya)
 - Verba (Rusiya)
 - Vital Drive (Rusiya)
-- Yalta TV (Rusiya)
 - Zhivaya priroda (Rusiya)
 - Zhivi! (Rusiya)
 - Zoo TV (Rusiya)
@@ -191,7 +171,6 @@
 - o2tv (Rusiya)
 - viju Explore (Rusiya)
 - viju History (Rusiya)
-- viju TV1000 (Rusiya)
 - viju+ Comedy HD (Rusiya)
 - viju+ Megahit HD (Rusiya)
 - viju+ Planet HD (Rusiya)
@@ -220,10 +199,8 @@
 - Bursa TV (Türkiyə)
 - Cay TV (Türkiyə)
 - Cekmekoy TV (Türkiyə)
-- DHA (Türkiyə)
 - Disney Jr. (Türkiyə)
 - ETV Manisa (Türkiyə)
-- Elsharq TV (Türkiyə)
 - Erzurum Web TV (Türkiyə)
 - FX (Türkiyə)
 - GZT (Türkiyə)
@@ -241,10 +218,12 @@
 - Natural TV (Türkiyə)
 - On4 TV (Türkiyə)
 - Qaf TV (Türkiyə)
-- RTG int. (Türkiyə)
 - S Sport 2 (Türkiyə)
 - TJK TV 2 (Türkiyə)
+- TRT 2 (Türkiyə)
 - TRT Belgesel (Türkiyə)
+- TRT Cocuk (Türkiyə)
+- TRT Genc (Türkiyə)
 - TRT Spor (Türkiyə)
 - TRT Spor 2 Ⓖ (Türkiyə)
 - TV 1 (Türkiyə)
@@ -256,6 +235,7 @@
 - Turksat Tanitim (Türkiyə)
 - Ulke TV (Türkiyə)
 - Viasat History (Türkiyə)
+- beIN Sports 1 Turk (Türkiyə)
 
 ## Səsi Android-də çıxmayanlar (səsli link tapılmadı)
 

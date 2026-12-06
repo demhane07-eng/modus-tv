@@ -1,16 +1,15 @@
-# Kanal hesabatı — 2026-12-05
+# Kanal hesabatı — 2026-12-06
 
-İşləyən: **454** · bu gün işləməyən: **226** · ehtiyat linklər: **355** · bir neçə keyfiyyətdə: **143**
+İşləyən: **450** · bu gün işləməyən: **230** · ehtiyat linklər: **350** · bir neçə keyfiyyətdə: **138**
 
 | Siyahı | İşləyən |
 |---|---|
-| Azərbaycan | 6 |
+| Azərbaycan | 7 |
 | Türkiyə | 139 |
-| Rusiya | 309 |
+| Rusiya | 304 |
 
 ## Bu gün işləməyənlər (sabah yenidən yoxlanılacaq)
 
-- Baku TV (Azərbaycan)
 - CBC Sport (Azərbaycan)
 - KN Music TV (Azərbaycan)
 - Mədəniyyət TV Ⓢ (Azərbaycan)
@@ -19,6 +18,8 @@
 - .black (Rusiya)
 - .sci-fi (Rusiya)
 - 15+ Music (Rusiya)
+- A1 (Rusiya)
+- A2 (Rusiya)
 - Afontovo (Rusiya)
 - Amedia Hit (Rusiya)
 - Amedia Premium (Rusiya)
@@ -39,7 +40,6 @@
 - Bober (Rusiya)
 - Boks TV (Rusiya)
 - Che! (Rusiya)
-- City Eden KinoDetektiv (Rusiya)
 - City Eden KinoSemya (Rusiya)
 - Classic Music (Rusiya)
 - Detskoe kino (Rusiya)
@@ -128,6 +128,7 @@
 - Russkiy Illusion (Rusiya)
 - Rybalka i okhota (Rusiya)
 - Rybolov (Rusiya)
+- SONGTV Russia (Rusiya)
 - START Air (Rusiya)
 - START World (Rusiya)
 - STS kids (Rusiya)
@@ -141,6 +142,8 @@
 - TERRA (Rusiya)
 - TLC (Rusiya)
 - TNT4 (Rusiya)
+- TNV-Tatarstan (Rusiya)
+- TV 21 (Rusiya)
 - TV 21 International (Rusiya)
 - TVK (Rusiya)
 - Tayny Galaktiki (Rusiya)
@@ -152,6 +155,7 @@
 - Travel Channel (Rusiya)
 - Travel+Adventure (Rusiya)
 - Unikum (Rusiya)
+- Univer TV (Rusiya)
 - V mire zhivotnykh (Rusiya)
 - Velvet. European Movies (Rusiya)
 - Velvet. Golden Collection (Rusiya)
@@ -189,6 +193,7 @@
 - Спас Ⓢ (Rusiya)
 - Тольятти 24 (Rusiya)
 - 360 (Türkiyə)
+- ATV Alanya (Türkiyə)
 - ATV Avrupa (Türkiyə)
 - Al-Rafidain TV (Türkiyə)
 - Alanya Posta TV (Türkiyə)
@@ -199,6 +204,7 @@
 - Bursa TV (Türkiyə)
 - Cay TV (Türkiyə)
 - Cekmekoy TV (Türkiyə)
+- DHA (Türkiyə)
 - Disney Jr. (Türkiyə)
 - ETV Manisa (Türkiyə)
 - Erzurum Web TV (Türkiyə)
@@ -222,15 +228,13 @@
 - TJK TV 2 (Türkiyə)
 - TRT 2 (Türkiyə)
 - TRT Belgesel (Türkiyə)
-- TRT Cocuk (Türkiyə)
-- TRT Genc (Türkiyə)
 - TRT Spor (Türkiyə)
 - TRT Spor 2 Ⓖ (Türkiyə)
 - TV 1 (Türkiyə)
 - TV 4 (Türkiyə)
 - TV 52 (Türkiyə)
-- TV Den (Türkiyə)
 - TVNET (Türkiyə)
+- Tele 1 (Türkiyə)
 - TurkHaber TV (Türkiyə)
 - Turksat Tanitim (Türkiyə)
 - Ulke TV (Türkiyə)

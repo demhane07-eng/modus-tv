@@ -1,23 +1,22 @@
-# Kanal hesabatı — 2026-12-08
+# Kanal hesabatı — 2026-12-09
 
-İşləyən: **437** · bu gün işləməyən: **204** · ehtiyat linklər: **264** · bir neçə keyfiyyətdə: **144**
+İşləyən: **444** · bu gün işləməyən: **197** · ehtiyat linklər: **260** · bir neçə keyfiyyətdə: **149**
 
 | Siyahı | İşləyən |
 |---|---|
 | Azərbaycan | 7 |
 | Türkiyə | 142 |
-| Rusiya | 288 |
+| Rusiya | 295 |
 
 ## Bu gün işləməyənlər (sabah yenidən yoxlanılacaq)
 
 - CBC Sport (Azərbaycan)
 - KN Music TV (Azərbaycan)
-- Mədəniyyət TV Ⓢ (Azərbaycan)
+- Xezer TV (Azərbaycan)
 - Xəzər Xəbər (Azərbaycan)
 - İctimai TV Ⓢ (Azərbaycan)
 - .sci-fi (Rusiya)
 - 15+ Music (Rusiya)
-- 6 TV Gorlovka (Rusiya)
 - Afontovo (Rusiya)
 - Amedia Hit (Rusiya)
 - Amedia Premium (Rusiya)
@@ -40,23 +39,16 @@
 - City Eden AutoGid (Rusiya)
 - City Eden Birma Play (Rusiya)
 - City Eden Classic Music (Rusiya)
-- City Eden KinoAction (Rusiya)
 - City Eden KinoArt (Rusiya)
-- City Eden KinoAsia (Rusiya)
 - City Eden KinoDetektiv (Rusiya)
-- City Eden KinoDok (Rusiya)
 - City Eden KinoDrama (Rusiya)
 - City Eden KinoFantastika (Rusiya)
-- City Eden KinoKlassika (Rusiya)
 - City Eden KinoKomediya (Rusiya)
-- City Eden KinoMistika (Rusiya)
 - City Eden KinoSemya (Rusiya)
 - City Eden MedZdrav (Rusiya)
 - City Eden Play (Rusiya)
 - City Eden Recepty Gurmana (Rusiya)
 - City Eden Sirtaki TV (Rusiya)
-- City Eden TV (Rusiya)
-- City Eden TeleNovella (Rusiya)
 - Detskoe kino (Rusiya)
 - Detvora+ (Rusiya)
 - DocuBox Russia (Rusiya)
@@ -107,6 +99,7 @@
 - Patriot (Rusiya)
 - Perviy Krymskiy (Rusiya)
 - Poehali! (Rusiya)
+- Pro Business (Rusiya)
 - Pro Lyubov (Rusiya)
 - RT Д Русский Ⓖ (Rusiya)
 - RTG TV (Rusiya)
@@ -119,6 +112,7 @@
 - Russkiy Detektiv (Rusiya)
 - Russkiy Illusion (Rusiya)
 - Rybalka i okhota (Rusiya)
+- SONGTV Russia (Rusiya)
 - START Air (Rusiya)
 - START World (Rusiya)
 - STS kids (Rusiya)
@@ -126,7 +120,6 @@
 - Sarafan (Rusiya)
 - Seven (Rusiya)
 - Simferopol 24 (Rusiya)
-- Sportivnyy (Rusiya)
 - Start Triumf (Rusiya)
 - TERRA (Rusiya)
 - TNT4 (Rusiya)
@@ -167,7 +160,7 @@
 - Спас Ⓢ (Rusiya)
 - Тольятти 24 (Rusiya)
 - 360 (Türkiyə)
-- ATV Alanya (Türkiyə)
+- ATV (Türkiyə)
 - ATV Avrupa (Türkiyə)
 - Al-Rafidain TV (Türkiyə)
 - Alanya Posta TV (Türkiyə)
@@ -195,20 +188,20 @@
 - Line TV (Türkiyə)
 - MTurk TV (Türkiyə)
 - MovieSmart Turk (Türkiyə)
+- NOW (Türkiyə)
 - National Geographic Wild (Türkiyə)
 - Natural TV (Türkiyə)
 - On4 TV (Türkiyə)
 - Qaf TV (Türkiyə)
 - TJK TV 2 (Türkiyə)
-- TRT 2 (Türkiyə)
 - TRT Belgesel (Türkiyə)
+- TRT Cocuk (Türkiyə)
 - TRT Spor (Türkiyə)
 - TRT Spor 2 Ⓖ (Türkiyə)
 - TV 1 (Türkiyə)
 - TV 4 (Türkiyə)
 - TV 52 (Türkiyə)
 - TVNET (Türkiyə)
-- Tele 1 (Türkiyə)
 - TurkHaber TV (Türkiyə)
 - Turksat Tanitim (Türkiyə)
 - Ulke TV (Türkiyə)

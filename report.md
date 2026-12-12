@@ -1,12 +1,12 @@
-# Kanal hesabatı — 2026-12-11
+# Kanal hesabatı — 2026-12-12
 
-İşləyən: **423** · bu gün işləməyən: **207** · ehtiyat linklər: **221** · bir neçə keyfiyyətdə: **158**
+İşləyən: **419** · bu gün işləməyən: **211** · ehtiyat linklər: **221** · bir neçə keyfiyyətdə: **152**
 
 | Siyahı | İşləyən |
 |---|---|
 | Azərbaycan | 7 |
 | Türkiyə | 146 |
-| Rusiya | 270 |
+| Rusiya | 266 |
 
 ## Bu gün işləməyənlər (sabah yenidən yoxlanılacaq)
 
@@ -19,6 +19,8 @@
 - 15+ Music (Rusiya)
 - 1HD Music Television (Rusiya)
 - 365 days TV (Rusiya)
+- A1 (Rusiya)
+- A2 (Rusiya)
 - Afontovo (Rusiya)
 - Amedia Hit (Rusiya)
 - Amedia Premium (Rusiya)
@@ -41,6 +43,7 @@
 - Che! (Rusiya)
 - Cinema (Rusiya)
 - City Eden KinoSemya (Rusiya)
+- Crimea 24 (Rusiya)
 - Da Vinci (Rusiya)
 - Detvora+ (Rusiya)
 - DocuBox Russia (Rusiya)
@@ -99,15 +102,16 @@
 - Patriot (Rusiya)
 - Perviy Krymskiy (Rusiya)
 - Poehali! (Rusiya)
+- Pro Business (Rusiya)
 - Pro Lyubov (Rusiya)
 - RT Д Русский Ⓖ (Rusiya)
 - RTG TV (Rusiya)
-- RTVi (Rusiya)
 - RU.TV Kids (Rusiya)
 - RZD TV (Rusiya)
 - Radio Shanson (Rusiya)
 - Retro (Rusiya)
 - Rodnoe Kino (Rusiya)
+- Rossiya 1 Vainah (Rusiya)
 - Rus (Rusiya)
 - Russian Extreme (Rusiya)
 - Russkiy Bestseller (Rusiya)
@@ -183,7 +187,6 @@
 - Bursa TV (Türkiyə)
 - Cay TV (Türkiyə)
 - Cekmekoy TV (Türkiyə)
-- DHA (Türkiyə)
 - Disney Jr. (Türkiyə)
 - ETV Manisa (Türkiyə)
 - Erzurum Web TV (Türkiyə)
@@ -198,13 +201,14 @@
 - Kanal Hayat (Türkiyə)
 - Line TV (Türkiyə)
 - MTurk TV (Türkiyə)
+- Med Muzik (Türkiyə)
 - MovieSmart Turk (Türkiyə)
 - NOW (Türkiyə)
 - National Geographic Wild (Türkiyə)
 - Natural TV (Türkiyə)
 - Qaf TV (Türkiyə)
-- Show TV (Türkiyə)
 - TJK TV 2 (Türkiyə)
+- TRT 2 (Türkiyə)
 - TRT Belgesel (Türkiyə)
 - TRT Spor (Türkiyə)
 - TRT Spor 2 Ⓖ (Türkiyə)

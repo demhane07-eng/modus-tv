@@ -1,15 +1,16 @@
-# Kanal hesabatı — 2026-12-12
+# Kanal hesabatı — 2026-12-13
 
-İşləyən: **419** · bu gün işləməyən: **211** · ehtiyat linklər: **221** · bir neçə keyfiyyətdə: **152**
+İşləyən: **426** · bu gün işləməyən: **207** · ehtiyat linklər: **222** · bir neçə keyfiyyətdə: **157**
 
 | Siyahı | İşləyən |
 |---|---|
-| Azərbaycan | 7 |
-| Türkiyə | 146 |
-| Rusiya | 266 |
+| Azərbaycan | 6 |
+| Türkiyə | 150 |
+| Rusiya | 270 |
 
 ## Bu gün işləməyənlər (sabah yenidən yoxlanılacaq)
 
+- Baku TV (Azərbaycan)
 - CBC Sport (Azərbaycan)
 - KN Music TV (Azərbaycan)
 - Xezer TV (Azərbaycan)
@@ -19,8 +20,6 @@
 - 15+ Music (Rusiya)
 - 1HD Music Television (Rusiya)
 - 365 days TV (Rusiya)
-- A1 (Rusiya)
-- A2 (Rusiya)
 - Afontovo (Rusiya)
 - Amedia Hit (Rusiya)
 - Amedia Premium (Rusiya)
@@ -43,7 +42,6 @@
 - Che! (Rusiya)
 - Cinema (Rusiya)
 - City Eden KinoSemya (Rusiya)
-- Crimea 24 (Rusiya)
 - Da Vinci (Rusiya)
 - Detvora+ (Rusiya)
 - DocuBox Russia (Rusiya)
@@ -102,7 +100,6 @@
 - Patriot (Rusiya)
 - Perviy Krymskiy (Rusiya)
 - Poehali! (Rusiya)
-- Pro Business (Rusiya)
 - Pro Lyubov (Rusiya)
 - RT Д Русский Ⓖ (Rusiya)
 - RTG TV (Rusiya)
@@ -176,17 +173,16 @@
 - Смотрим: Тайны (Rusiya)
 - Спас Ⓢ (Rusiya)
 - Тольятти 24 (Rusiya)
-- 360 (Türkiyə)
 - ATV Avrupa (Türkiyə)
 - Al-Rafidain TV (Türkiyə)
 - Alanya Posta TV (Türkiyə)
 - Altas TV (Türkiyə)
 - BBC Earth Turkiye (Türkiyə)
 - BabyTV Turkiye (Türkiyə)
-- Bir TV (Türkiyə)
 - Bursa TV (Türkiyə)
 - Cay TV (Türkiyə)
 - Cekmekoy TV (Türkiyə)
+- DHA (Türkiyə)
 - Disney Jr. (Türkiyə)
 - ETV Manisa (Türkiyə)
 - Erzurum Web TV (Türkiyə)
@@ -199,11 +195,11 @@
 - Kanal 33 (Türkiyə)
 - Kanal 34 (Türkiyə)
 - Kanal Hayat (Türkiyə)
+- Kayi TV (Türkiyə)
 - Line TV (Türkiyə)
 - MTurk TV (Türkiyə)
 - Med Muzik (Türkiyə)
 - MovieSmart Turk (Türkiyə)
-- NOW (Türkiyə)
 - National Geographic Wild (Türkiyə)
 - Natural TV (Türkiyə)
 - Qaf TV (Türkiyə)
@@ -213,9 +209,9 @@
 - TRT Spor (Türkiyə)
 - TRT Spor 2 Ⓖ (Türkiyə)
 - TV 1 (Türkiyə)
-- TV 4 (Türkiyə)
 - TV 52 (Türkiyə)
 - TVNET (Türkiyə)
+- Tele 1 (Türkiyə)
 - TurkHaber TV (Türkiyə)
 - Turksat Tanitim (Türkiyə)
 - Ulke TV (Türkiyə)

@@ -1,16 +1,15 @@
-# Kanal hesabatı — 2026-12-13
+# Kanal hesabatı — 2026-12-14
 
-İşləyən: **426** · bu gün işləməyən: **207** · ehtiyat linklər: **222** · bir neçə keyfiyyətdə: **157**
+İşləyən: **428** · bu gün işləməyən: **204** · ehtiyat linklər: **222** · bir neçə keyfiyyətdə: **157**
 
 | Siyahı | İşləyən |
 |---|---|
-| Azərbaycan | 6 |
-| Türkiyə | 150 |
-| Rusiya | 270 |
+| Azərbaycan | 7 |
+| Türkiyə | 152 |
+| Rusiya | 269 |
 
 ## Bu gün işləməyənlər (sabah yenidən yoxlanılacaq)
 
-- Baku TV (Azərbaycan)
 - CBC Sport (Azərbaycan)
 - KN Music TV (Azərbaycan)
 - Xezer TV (Azərbaycan)
@@ -124,6 +123,7 @@
 - Sarafan (Rusiya)
 - Seven (Rusiya)
 - Simferopol 24 (Rusiya)
+- Sportivnyy (Rusiya)
 - Start Triumf (Rusiya)
 - TERRA (Rusiya)
 - TNT4 (Rusiya)
@@ -173,6 +173,7 @@
 - Смотрим: Тайны (Rusiya)
 - Спас Ⓢ (Rusiya)
 - Тольятти 24 (Rusiya)
+- ATV (Türkiyə)
 - ATV Avrupa (Türkiyə)
 - Al-Rafidain TV (Türkiyə)
 - Alanya Posta TV (Türkiyə)
@@ -195,16 +196,13 @@
 - Kanal 33 (Türkiyə)
 - Kanal 34 (Türkiyə)
 - Kanal Hayat (Türkiyə)
-- Kayi TV (Türkiyə)
 - Line TV (Türkiyə)
 - MTurk TV (Türkiyə)
-- Med Muzik (Türkiyə)
 - MovieSmart Turk (Türkiyə)
 - National Geographic Wild (Türkiyə)
 - Natural TV (Türkiyə)
 - Qaf TV (Türkiyə)
 - TJK TV 2 (Türkiyə)
-- TRT 2 (Türkiyə)
 - TRT Belgesel (Türkiyə)
 - TRT Spor (Türkiyə)
 - TRT Spor 2 Ⓖ (Türkiyə)
@@ -216,7 +214,6 @@
 - Turksat Tanitim (Türkiyə)
 - Ulke TV (Türkiyə)
 - Viasat History (Türkiyə)
-- beIN Sports 1 Turk (Türkiyə)
 
 ## Səsi Android-də çıxmayanlar (səsli link tapılmadı)
 

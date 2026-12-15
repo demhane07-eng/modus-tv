@@ -1,12 +1,12 @@
-# Kanal hesabatı — 2026-12-14
+# Kanal hesabatı — 2026-12-15
 
-İşləyən: **428** · bu gün işləməyən: **204** · ehtiyat linklər: **222** · bir neçə keyfiyyətdə: **157**
+İşləyən: **409** · bu gün işləməyən: **223** · ehtiyat linklər: **223** · bir neçə keyfiyyətdə: **162**
 
 | Siyahı | İşləyən |
 |---|---|
 | Azərbaycan | 7 |
 | Türkiyə | 152 |
-| Rusiya | 269 |
+| Rusiya | 250 |
 
 ## Bu gün işləməyənlər (sabah yenidən yoxlanılacaq)
 
@@ -40,7 +40,26 @@
 - Channel 5 (Rusiya)
 - Che! (Rusiya)
 - Cinema (Rusiya)
+- City Eden AutoGid (Rusiya)
+- City Eden Birma Play (Rusiya)
+- City Eden Classic Music (Rusiya)
+- City Eden KinoAction (Rusiya)
+- City Eden KinoArt (Rusiya)
+- City Eden KinoAsia (Rusiya)
+- City Eden KinoDetektiv (Rusiya)
+- City Eden KinoDok (Rusiya)
+- City Eden KinoDrama (Rusiya)
+- City Eden KinoFantastika (Rusiya)
+- City Eden KinoKlassika (Rusiya)
+- City Eden KinoKomediya (Rusiya)
+- City Eden KinoMistika (Rusiya)
 - City Eden KinoSemya (Rusiya)
+- City Eden MedZdrav (Rusiya)
+- City Eden Play (Rusiya)
+- City Eden Recepty Gurmana (Rusiya)
+- City Eden Sirtaki TV (Rusiya)
+- City Eden TV (Rusiya)
+- City Eden TeleNovella (Rusiya)
 - Da Vinci (Rusiya)
 - Detvora+ (Rusiya)
 - DocuBox Russia (Rusiya)
@@ -57,6 +76,7 @@
 - Feniks plus Kino (Rusiya)
 - Friday! International Kazakhstan (Rusiya)
 - Gorodskoy telekanal (Rusiya)
+- Gubernia Samara (Rusiya)
 - Gulli Girl (Rusiya)
 - Hollywood (Rusiya)
 - Illusion+ (Rusiya)
@@ -96,6 +116,7 @@
 - O! International (Rusiya)
 - OTR (Rusiya)
 - Okko Futbol (Rusiya)
+- Otkritiy mir. Zdorove (Rusiya)
 - Patriot (Rusiya)
 - Perviy Krymskiy (Rusiya)
 - Poehali! (Rusiya)
@@ -115,7 +136,6 @@
 - Russkiy Illusion (Rusiya)
 - Rybalka i okhota (Rusiya)
 - Ryzhiy (Rusiya)
-- SONGTV Russia (Rusiya)
 - START Air (Rusiya)
 - START World (Rusiya)
 - STS kids (Rusiya)
@@ -123,7 +143,6 @@
 - Sarafan (Rusiya)
 - Seven (Rusiya)
 - Simferopol 24 (Rusiya)
-- Sportivnyy (Rusiya)
 - Start Triumf (Rusiya)
 - TERRA (Rusiya)
 - TNT4 (Rusiya)
@@ -173,7 +192,6 @@
 - Смотрим: Тайны (Rusiya)
 - Спас Ⓢ (Rusiya)
 - Тольятти 24 (Rusiya)
-- ATV (Türkiyə)
 - ATV Avrupa (Türkiyə)
 - Al-Rafidain TV (Türkiyə)
 - Alanya Posta TV (Türkiyə)
@@ -187,6 +205,7 @@
 - Disney Jr. (Türkiyə)
 - ETV Manisa (Türkiyə)
 - Erzurum Web TV (Türkiyə)
+- EuroStar (Türkiyə)
 - FX (Türkiyə)
 - GZT (Türkiyə)
 - Guneydogu TV (Türkiyə)

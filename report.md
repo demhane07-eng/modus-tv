@@ -1,11 +1,11 @@
-# Kanal hesabatı — 2026-12-15
+# Kanal hesabatı — 2026-12-16
 
-İşləyən: **409** · bu gün işləməyən: **223** · ehtiyat linklər: **223** · bir neçə keyfiyyətdə: **162**
+İşləyən: **407** · bu gün işləməyən: **225** · ehtiyat linklər: **223** · bir neçə keyfiyyətdə: **160**
 
 | Siyahı | İşləyən |
 |---|---|
 | Azərbaycan | 7 |
-| Türkiyə | 152 |
+| Türkiyə | 150 |
 | Rusiya | 250 |
 
 ## Bu gün işləməyənlər (sabah yenidən yoxlanılacaq)
@@ -76,7 +76,6 @@
 - Feniks plus Kino (Rusiya)
 - Friday! International Kazakhstan (Rusiya)
 - Gorodskoy telekanal (Rusiya)
-- Gubernia Samara (Rusiya)
 - Gulli Girl (Rusiya)
 - Hollywood (Rusiya)
 - Illusion+ (Rusiya)
@@ -136,6 +135,7 @@
 - Russkiy Illusion (Rusiya)
 - Rybalka i okhota (Rusiya)
 - Ryzhiy (Rusiya)
+- SONGTV Russia (Rusiya)
 - START Air (Rusiya)
 - START World (Rusiya)
 - STS kids (Rusiya)
@@ -203,9 +203,9 @@
 - Cekmekoy TV (Türkiyə)
 - DHA (Türkiyə)
 - Disney Jr. (Türkiyə)
+- ERTV (Türkiyə)
 - ETV Manisa (Türkiyə)
 - Erzurum Web TV (Türkiyə)
-- EuroStar (Türkiyə)
 - FX (Türkiyə)
 - GZT (Türkiyə)
 - Guneydogu TV (Türkiyə)
@@ -215,6 +215,7 @@
 - Kanal 33 (Türkiyə)
 - Kanal 34 (Türkiyə)
 - Kanal Hayat (Türkiyə)
+- Kay TV (Türkiyə)
 - Line TV (Türkiyə)
 - MTurk TV (Türkiyə)
 - MovieSmart Turk (Türkiyə)
@@ -222,6 +223,7 @@
 - Natural TV (Türkiyə)
 - Qaf TV (Türkiyə)
 - TJK TV 2 (Türkiyə)
+- TRT 2 (Türkiyə)
 - TRT Belgesel (Türkiyə)
 - TRT Spor (Türkiyə)
 - TRT Spor 2 Ⓖ (Türkiyə)
@@ -295,6 +297,7 @@
 - Simferopol 24 (Rusiya) · son işləmə: heç vaxt
 - Start Triumf (Rusiya) · son işləmə: heç vaxt
 - TJK TV 2 (Türkiyə) · son işləmə: heç vaxt
+- TRT Belgesel (Türkiyə) · son işləmə: 2026-11-15
 - TRT Spor (Türkiyə) · son işləmə: heç vaxt
 - TRT Spor 2 Ⓖ (Türkiyə) · son işləmə: heç vaxt
 - TV 1 (Türkiyə) · son işləmə: heç vaxt

@@ -1,15 +1,16 @@
-# Kanal hesabatı — 2026-12-16
+# Kanal hesabatı — 2026-12-17
 
-İşləyən: **407** · bu gün işləməyən: **225** · ehtiyat linklər: **223** · bir neçə keyfiyyətdə: **160**
+İşləyən: **423** · bu gün işləməyən: **189** · ehtiyat linklər: **197** · bir neçə keyfiyyətdə: **149**
 
 | Siyahı | İşləyən |
 |---|---|
-| Azərbaycan | 7 |
-| Türkiyə | 150 |
-| Rusiya | 250 |
+| Azərbaycan | 6 |
+| Türkiyə | 153 |
+| Rusiya | 264 |
 
 ## Bu gün işləməyənlər (sabah yenidən yoxlanılacaq)
 
+- Baku TV (Azərbaycan)
 - CBC Sport (Azərbaycan)
 - KN Music TV (Azərbaycan)
 - Xezer TV (Azərbaycan)
@@ -40,24 +41,8 @@
 - Channel 5 (Rusiya)
 - Che! (Rusiya)
 - Cinema (Rusiya)
-- City Eden AutoGid (Rusiya)
-- City Eden Birma Play (Rusiya)
-- City Eden Classic Music (Rusiya)
-- City Eden KinoAction (Rusiya)
-- City Eden KinoArt (Rusiya)
-- City Eden KinoAsia (Rusiya)
-- City Eden KinoDetektiv (Rusiya)
-- City Eden KinoDok (Rusiya)
-- City Eden KinoDrama (Rusiya)
-- City Eden KinoFantastika (Rusiya)
 - City Eden KinoKlassika (Rusiya)
-- City Eden KinoKomediya (Rusiya)
-- City Eden KinoMistika (Rusiya)
 - City Eden KinoSemya (Rusiya)
-- City Eden MedZdrav (Rusiya)
-- City Eden Play (Rusiya)
-- City Eden Recepty Gurmana (Rusiya)
-- City Eden Sirtaki TV (Rusiya)
 - City Eden TV (Rusiya)
 - City Eden TeleNovella (Rusiya)
 - Da Vinci (Rusiya)
@@ -156,6 +141,7 @@
 - Tochka otryva (Rusiya)
 - Travel+Adventure (Rusiya)
 - Unikum (Rusiya)
+- Univer TV (Rusiya)
 - V gostyakh u skazki (Rusiya)
 - Velvet. European Movies (Rusiya)
 - Velvet. Golden Collection (Rusiya)
@@ -192,49 +178,27 @@
 - Смотрим: Тайны (Rusiya)
 - Спас Ⓢ (Rusiya)
 - Тольятти 24 (Rusiya)
-- ATV Avrupa (Türkiyə)
+- Якутия 24 (Rusiya)
+- A Haber (Türkiyə)
+- A Para (Türkiyə)
+- A Spor SD (Türkiyə)
+- A2TV (Türkiyə)
+- ATV (Türkiyə)
 - Al-Rafidain TV (Türkiyə)
-- Alanya Posta TV (Türkiyə)
-- Altas TV (Türkiyə)
 - BBC Earth Turkiye (Türkiyə)
 - BabyTV Turkiye (Türkiyə)
-- Bursa TV (Türkiyə)
-- Cay TV (Türkiyə)
-- Cekmekoy TV (Türkiyə)
+- CNBC-e (Türkiyə)
 - DHA (Türkiyə)
 - Disney Jr. (Türkiyə)
-- ERTV (Türkiyə)
-- ETV Manisa (Türkiyə)
-- Erzurum Web TV (Türkiyə)
 - FX (Türkiyə)
-- GZT (Türkiyə)
-- Guneydogu TV (Türkiyə)
-- Icel TV (Türkiyə)
-- Kanal 3 (Türkiyə)
-- Kanal 32 (Türkiyə)
-- Kanal 33 (Türkiyə)
-- Kanal 34 (Türkiyə)
-- Kanal Hayat (Türkiyə)
-- Kay TV (Türkiyə)
-- Line TV (Türkiyə)
-- MTurk TV (Türkiyə)
-- MovieSmart Turk (Türkiyə)
-- National Geographic Wild (Türkiyə)
-- Natural TV (Türkiyə)
-- Qaf TV (Türkiyə)
+- Minika Cocuk (Türkiyə)
+- Minika Go (Türkiyə)
+- Show TV (Türkiyə)
+- Show Turk (Türkiyə)
 - TJK TV 2 (Türkiyə)
-- TRT 2 (Türkiyə)
 - TRT Belgesel (Türkiyə)
 - TRT Spor (Türkiyə)
 - TRT Spor 2 Ⓖ (Türkiyə)
-- TV 1 (Türkiyə)
-- TV 52 (Türkiyə)
-- TVNET (Türkiyə)
-- Tele 1 (Türkiyə)
-- TurkHaber TV (Türkiyə)
-- Turksat Tanitim (Türkiyə)
-- Ulke TV (Türkiyə)
-- Viasat History (Türkiyə)
 
 ## Səsi Android-də çıxmayanlar (səsli link tapılmadı)
 
@@ -246,29 +210,23 @@
 - 15+ Music (Rusiya) · son işləmə: heç vaxt
 - Afontovo (Rusiya) · son işləmə: heç vaxt
 - Al-Rafidain TV (Türkiyə) · son işləmə: heç vaxt
-- Altas TV (Türkiyə) · son işləmə: heç vaxt
 - Amedia Premium (Rusiya) · son işləmə: heç vaxt
 - BBC Earth Turkiye (Türkiyə) · son işləmə: heç vaxt
 - BabyTV Turkiye (Türkiyə) · son işləmə: heç vaxt
 - Bursa TV (Türkiyə) · son işləmə: heç vaxt
 - CBC Sport (Azərbaycan) · son işləmə: heç vaxt
-- Cay TV (Türkiyə) · son işləmə: heç vaxt
 - Cekmekoy TV (Türkiyə) · son işləmə: heç vaxt
 - City Eden KinoSemya (Rusiya) · son işləmə: heç vaxt
 - Detvora+ (Rusiya) · son işləmə: heç vaxt
 - Disney Jr. (Türkiyə) · son işləmə: heç vaxt
 - DocuBox Russia (Rusiya) · son işləmə: heç vaxt
 - Don 24 (Rusiya) · son işləmə: heç vaxt
-- ETV Manisa (Türkiyə) · son işləmə: heç vaxt
 - English Class (Rusiya) · son işləmə: heç vaxt
 - FX (Türkiyə) · son işləmə: heç vaxt
 - Feniks plus Kino (Rusiya) · son işləmə: heç vaxt
 - GZT (Türkiyə) · son işləmə: heç vaxt
 - Gorodskoy telekanal (Rusiya) · son işləmə: heç vaxt
-- Guneydogu TV (Türkiyə) · son işləmə: heç vaxt
 - Hollywood (Rusiya) · son işləmə: heç vaxt
-- Icel TV (Türkiyə) · son işləmə: heç vaxt
-- Kanal 32 (Türkiyə) · son işləmə: heç vaxt
 - Kanal 33 (Türkiyə) · son işləmə: heç vaxt
 - Kanal 34 (Türkiyə) · son işləmə: heç vaxt
 - Kanal Hayat (Türkiyə) · son işləmə: heç vaxt
@@ -277,8 +235,6 @@
 - LDPR TV (Rusiya) · son işləmə: heç vaxt
 - Legendarnyy 24 (Rusiya) · son işləmə: heç vaxt
 - LenTV24 (Rusiya) · son işləmə: heç vaxt
-- Line TV (Türkiyə) · son işləmə: heç vaxt
-- MTurk TV (Türkiyə) · son işləmə: heç vaxt
 - Millet (Rusiya) · son işləmə: heç vaxt
 - MovieSmart Turk (Türkiyə) · son işləmə: heç vaxt
 - National Geographic Wild (Türkiyə) · son işləmə: heç vaxt
@@ -300,14 +256,11 @@
 - TRT Belgesel (Türkiyə) · son işləmə: 2026-11-15
 - TRT Spor (Türkiyə) · son işləmə: heç vaxt
 - TRT Spor 2 Ⓖ (Türkiyə) · son işləmə: heç vaxt
-- TV 1 (Türkiyə) · son işləmə: heç vaxt
-- TV 52 (Türkiyə) · son işləmə: heç vaxt
 - TVK (Rusiya) · son işləmə: heç vaxt
 - TVNET (Türkiyə) · son işləmə: heç vaxt
 - Teatr (Rusiya) · son işləmə: heç vaxt
 - Teleputeshestviya (Rusiya) · son işləmə: heç vaxt
 - Tochka TV (Rusiya) · son işləmə: heç vaxt
-- TurkHaber TV (Türkiyə) · son işləmə: heç vaxt
 - Turksat Tanitim (Türkiyə) · son işləmə: heç vaxt
 - Ulke TV (Türkiyə) · son işləmə: heç vaxt
 - Unikum (Rusiya) · son işləmə: heç vaxt

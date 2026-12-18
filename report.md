@@ -1,18 +1,18 @@
-# Kanal hesabatı — 2026-12-17
+# Kanal hesabatı — 2026-12-18
 
-İşləyən: **423** · bu gün işləməyən: **189** · ehtiyat linklər: **197** · bir neçə keyfiyyətdə: **149**
+İşləyən: **420** · bu gün işləməyən: **195** · ehtiyat linklər: **199** · bir neçə keyfiyyətdə: **156**
 
 | Siyahı | İşləyən |
 |---|---|
 | Azərbaycan | 6 |
-| Türkiyə | 153 |
-| Rusiya | 264 |
+| Türkiyə | 164 |
+| Rusiya | 250 |
 
 ## Bu gün işləməyənlər (sabah yenidən yoxlanılacaq)
 
-- Baku TV (Azərbaycan)
 - CBC Sport (Azərbaycan)
 - KN Music TV (Azərbaycan)
+- Mədəniyyət TV Ⓢ (Azərbaycan)
 - Xezer TV (Azərbaycan)
 - Xəzər Xəbər (Azərbaycan)
 - İctimai TV Ⓢ (Azərbaycan)
@@ -41,8 +41,24 @@
 - Channel 5 (Rusiya)
 - Che! (Rusiya)
 - Cinema (Rusiya)
+- City Eden AutoGid (Rusiya)
+- City Eden Birma Play (Rusiya)
+- City Eden Classic Music (Rusiya)
+- City Eden KinoAction (Rusiya)
+- City Eden KinoArt (Rusiya)
+- City Eden KinoAsia (Rusiya)
+- City Eden KinoDetektiv (Rusiya)
+- City Eden KinoDok (Rusiya)
+- City Eden KinoDrama (Rusiya)
+- City Eden KinoFantastika (Rusiya)
 - City Eden KinoKlassika (Rusiya)
+- City Eden KinoKomediya (Rusiya)
+- City Eden KinoMistika (Rusiya)
 - City Eden KinoSemya (Rusiya)
+- City Eden MedZdrav (Rusiya)
+- City Eden Play (Rusiya)
+- City Eden Recepty Gurmana (Rusiya)
+- City Eden Sirtaki TV (Rusiya)
 - City Eden TV (Rusiya)
 - City Eden TeleNovella (Rusiya)
 - Da Vinci (Rusiya)
@@ -80,6 +96,7 @@
 - Legendarnyy 24 (Rusiya)
 - LenTV24 (Rusiya)
 - MCM Top (Rusiya)
+- MMA-TV.com (Rusiya)
 - Mama (Rusiya)
 - Match! Arena (Rusiya)
 - Match! Boets (Rusiya)
@@ -100,13 +117,13 @@
 - O! International (Rusiya)
 - OTR (Rusiya)
 - Okko Futbol (Rusiya)
-- Otkritiy mir. Zdorove (Rusiya)
 - Patriot (Rusiya)
 - Perviy Krymskiy (Rusiya)
 - Poehali! (Rusiya)
 - Pro Lyubov (Rusiya)
 - RT Д Русский Ⓖ (Rusiya)
 - RTG TV (Rusiya)
+- RTVi (Rusiya)
 - RU.TV Kids (Rusiya)
 - RZD TV (Rusiya)
 - Radio Shanson (Rusiya)
@@ -141,7 +158,6 @@
 - Tochka otryva (Rusiya)
 - Travel+Adventure (Rusiya)
 - Unikum (Rusiya)
-- Univer TV (Rusiya)
 - V gostyakh u skazki (Rusiya)
 - Velvet. European Movies (Rusiya)
 - Velvet. Golden Collection (Rusiya)
@@ -164,7 +180,6 @@
 - viju Explore (Rusiya)
 - viju History (Rusiya)
 - viju Nature (Rusiya)
-- viju TV1000 action (Rusiya)
 - viju+ Sport (Rusiya)
 - Карусель Ⓢ (Rusiya)
 - Катунь 24 Ⓞ (Rusiya)
@@ -178,27 +193,18 @@
 - Смотрим: Тайны (Rusiya)
 - Спас Ⓢ (Rusiya)
 - Тольятти 24 (Rusiya)
-- Якутия 24 (Rusiya)
-- A Haber (Türkiyə)
-- A Para (Türkiyə)
-- A Spor SD (Türkiyə)
-- A2TV (Türkiyə)
 - ATV (Türkiyə)
 - Al-Rafidain TV (Türkiyə)
 - BBC Earth Turkiye (Türkiyə)
 - BabyTV Turkiye (Türkiyə)
-- CNBC-e (Türkiyə)
 - DHA (Türkiyə)
 - Disney Jr. (Türkiyə)
 - FX (Türkiyə)
-- Minika Cocuk (Türkiyə)
-- Minika Go (Türkiyə)
-- Show TV (Türkiyə)
-- Show Turk (Türkiyə)
 - TJK TV 2 (Türkiyə)
 - TRT Belgesel (Türkiyə)
 - TRT Spor (Türkiyə)
 - TRT Spor 2 Ⓖ (Türkiyə)
+- Tele 1 (Türkiyə)
 
 ## Səsi Android-də çıxmayanlar (səsli link tapılmadı)
 
@@ -239,6 +245,7 @@
 - MovieSmart Turk (Türkiyə) · son işləmə: heç vaxt
 - National Geographic Wild (Türkiyə) · son işləmə: heç vaxt
 - Natural TV (Türkiyə) · son işləmə: heç vaxt
+- Okko Futbol (Rusiya) · son işləmə: 2026-11-17
 - Patriot (Rusiya) · son işləmə: heç vaxt
 - Perviy Krymskiy (Rusiya) · son işləmə: heç vaxt
 - Pro Lyubov (Rusiya) · son işləmə: heç vaxt

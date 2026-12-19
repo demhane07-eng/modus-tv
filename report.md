@@ -1,12 +1,12 @@
-# Kanal hesabatı — 2026-12-18
+# Kanal hesabatı — 2026-12-19
 
-İşləyən: **420** · bu gün işləməyən: **195** · ehtiyat linklər: **199** · bir neçə keyfiyyətdə: **156**
+İşləyən: **418** · bu gün işləməyən: **197** · ehtiyat linklər: **201** · bir neçə keyfiyyətdə: **151**
 
 | Siyahı | İşləyən |
 |---|---|
 | Azərbaycan | 6 |
-| Türkiyə | 164 |
-| Rusiya | 250 |
+| Türkiyə | 163 |
+| Rusiya | 249 |
 
 ## Bu gün işləməyənlər (sabah yenidən yoxlanılacaq)
 
@@ -20,6 +20,7 @@
 - 15+ Music (Rusiya)
 - 1HD Music Television (Rusiya)
 - 365 days TV (Rusiya)
+- 6 TV Gorlovka (Rusiya)
 - Afontovo (Rusiya)
 - Amedia Hit (Rusiya)
 - Amedia Premium (Rusiya)
@@ -96,7 +97,6 @@
 - Legendarnyy 24 (Rusiya)
 - LenTV24 (Rusiya)
 - MCM Top (Rusiya)
-- MMA-TV.com (Rusiya)
 - Mama (Rusiya)
 - Match! Arena (Rusiya)
 - Match! Boets (Rusiya)
@@ -111,6 +111,7 @@
 - Mult (Rusiya)
 - Mult i muzyka (Rusiya)
 - Muzyka Pervogo (Rusiya)
+- NTV Sledstviye veli (Rusiya)
 - National Geographic (Rusiya)
 - National Geographic Wild (Rusiya)
 - Nostalgia (Rusiya)
@@ -123,7 +124,6 @@
 - Pro Lyubov (Rusiya)
 - RT Д Русский Ⓖ (Rusiya)
 - RTG TV (Rusiya)
-- RTVi (Rusiya)
 - RU.TV Kids (Rusiya)
 - RZD TV (Rusiya)
 - Radio Shanson (Rusiya)
@@ -145,6 +145,7 @@
 - Sarafan (Rusiya)
 - Seven (Rusiya)
 - Simferopol 24 (Rusiya)
+- Sportivnyy (Rusiya)
 - Start Triumf (Rusiya)
 - TERRA (Rusiya)
 - TNT4 (Rusiya)
@@ -193,18 +194,19 @@
 - Смотрим: Тайны (Rusiya)
 - Спас Ⓢ (Rusiya)
 - Тольятти 24 (Rusiya)
-- ATV (Türkiyə)
 - Al-Rafidain TV (Türkiyə)
 - BBC Earth Turkiye (Türkiyə)
 - BabyTV Turkiye (Türkiyə)
 - DHA (Türkiyə)
 - Disney Jr. (Türkiyə)
 - FX (Türkiyə)
+- Haber61 TV (Türkiyə)
+- Spacetoon Turkey (Türkiyə)
 - TJK TV 2 (Türkiyə)
+- TRT 2 (Türkiyə)
 - TRT Belgesel (Türkiyə)
 - TRT Spor (Türkiyə)
 - TRT Spor 2 Ⓖ (Türkiyə)
-- Tele 1 (Türkiyə)
 
 ## Səsi Android-də çıxmayanlar (səsli link tapılmadı)
 

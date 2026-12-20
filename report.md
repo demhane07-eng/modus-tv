@@ -1,12 +1,12 @@
-# Kanal hesabatı — 2026-12-19
+# Kanal hesabatı — 2026-12-20
 
-İşləyən: **418** · bu gün işləməyən: **197** · ehtiyat linklər: **201** · bir neçə keyfiyyətdə: **151**
+İşləyən: **421** · bu gün işləməyən: **193** · ehtiyat linklər: **202** · bir neçə keyfiyyətdə: **151**
 
 | Siyahı | İşləyən |
 |---|---|
 | Azərbaycan | 6 |
-| Türkiyə | 163 |
-| Rusiya | 249 |
+| Türkiyə | 165 |
+| Rusiya | 250 |
 
 ## Bu gün işləməyənlər (sabah yenidən yoxlanılacaq)
 
@@ -20,7 +20,8 @@
 - 15+ Music (Rusiya)
 - 1HD Music Television (Rusiya)
 - 365 days TV (Rusiya)
-- 6 TV Gorlovka (Rusiya)
+- A1 (Rusiya)
+- A2 (Rusiya)
 - Afontovo (Rusiya)
 - Amedia Hit (Rusiya)
 - Amedia Premium (Rusiya)
@@ -111,7 +112,6 @@
 - Mult (Rusiya)
 - Mult i muzyka (Rusiya)
 - Muzyka Pervogo (Rusiya)
-- NTV Sledstviye veli (Rusiya)
 - National Geographic (Rusiya)
 - National Geographic Wild (Rusiya)
 - Nostalgia (Rusiya)
@@ -145,7 +145,6 @@
 - Sarafan (Rusiya)
 - Seven (Rusiya)
 - Simferopol 24 (Rusiya)
-- Sportivnyy (Rusiya)
 - Start Triumf (Rusiya)
 - TERRA (Rusiya)
 - TNT4 (Rusiya)
@@ -195,13 +194,10 @@
 - Спас Ⓢ (Rusiya)
 - Тольятти 24 (Rusiya)
 - Al-Rafidain TV (Türkiyə)
-- BBC Earth Turkiye (Türkiyə)
 - BabyTV Turkiye (Türkiyə)
 - DHA (Türkiyə)
 - Disney Jr. (Türkiyə)
 - FX (Türkiyə)
-- Haber61 TV (Türkiyə)
-- Spacetoon Turkey (Türkiyə)
 - TJK TV 2 (Türkiyə)
 - TRT 2 (Türkiyə)
 - TRT Belgesel (Türkiyə)
@@ -218,8 +214,10 @@
 - 15+ Music (Rusiya) · son işləmə: heç vaxt
 - Afontovo (Rusiya) · son işləmə: heç vaxt
 - Al-Rafidain TV (Türkiyə) · son işləmə: heç vaxt
+- Amedia Hit (Rusiya) · son işləmə: 2026-11-19
 - Amedia Premium (Rusiya) · son işləmə: heç vaxt
 - BBC Earth Turkiye (Türkiyə) · son işləmə: heç vaxt
+- BRIDGE Deluxe (Rusiya) · son işləmə: 2026-11-19
 - BabyTV Turkiye (Türkiyə) · son işləmə: heç vaxt
 - Bursa TV (Türkiyə) · son işləmə: heç vaxt
 - CBC Sport (Azərbaycan) · son işləmə: heç vaxt
@@ -230,7 +228,9 @@
 - DocuBox Russia (Rusiya) · son işləmə: heç vaxt
 - Don 24 (Rusiya) · son işləmə: heç vaxt
 - English Class (Rusiya) · son işləmə: heç vaxt
+- FAN (Rusiya) · son işləmə: 2026-11-19
 - FX (Türkiyə) · son işləmə: heç vaxt
+- Fashion&LifeStyle (Rusiya) · son işləmə: 2026-11-19
 - Feniks plus Kino (Rusiya) · son işləmə: heç vaxt
 - GZT (Türkiyə) · son işləmə: heç vaxt
 - Gorodskoy telekanal (Rusiya) · son işləmə: heç vaxt
@@ -243,8 +243,13 @@
 - LDPR TV (Rusiya) · son işləmə: heç vaxt
 - Legendarnyy 24 (Rusiya) · son işləmə: heç vaxt
 - LenTV24 (Rusiya) · son işləmə: heç vaxt
+- Match! Arena (Rusiya) · son işləmə: 2026-11-19
+- Match! Boets (Rusiya) · son işləmə: 2026-11-19
+- Match! Igra (Rusiya) · son işləmə: 2026-11-19
+- Mezzo Live (Rusiya) · son işləmə: 2026-11-19
 - Millet (Rusiya) · son işləmə: heç vaxt
 - MovieSmart Turk (Türkiyə) · son işləmə: heç vaxt
+- Mult i muzyka (Rusiya) · son işləmə: 2026-11-19
 - National Geographic Wild (Türkiyə) · son işləmə: heç vaxt
 - Natural TV (Türkiyə) · son işləmə: heç vaxt
 - Okko Futbol (Rusiya) · son işləmə: 2026-11-17
@@ -257,6 +262,8 @@
 - RZD TV (Rusiya) · son işləmə: heç vaxt
 - Radio Shanson (Rusiya) · son işləmə: heç vaxt
 - Russian Extreme (Rusiya) · son işləmə: heç vaxt
+- Russkiy Bestseller (Rusiya) · son işləmə: 2026-11-19
+- Russkiy Detektiv (Rusiya) · son işləmə: 2026-11-19
 - Russkiy Illusion (Rusiya) · son işləmə: heç vaxt
 - Seven (Rusiya) · son işləmə: heç vaxt
 - Simferopol 24 (Rusiya) · son işləmə: heç vaxt
@@ -270,6 +277,7 @@
 - Teatr (Rusiya) · son işləmə: heç vaxt
 - Teleputeshestviya (Rusiya) · son işləmə: heç vaxt
 - Tochka TV (Rusiya) · son işləmə: heç vaxt
+- Travel+Adventure (Rusiya) · son işləmə: 2026-11-19
 - Turksat Tanitim (Türkiyə) · son işləmə: heç vaxt
 - Ulke TV (Türkiyə) · son işləmə: heç vaxt
 - Unikum (Rusiya) · son işləmə: heç vaxt

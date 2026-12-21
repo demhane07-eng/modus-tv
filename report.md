@@ -1,15 +1,16 @@
-# Kanal hesabatı — 2026-12-20
+# Kanal hesabatı — 2026-12-21
 
-İşləyən: **421** · bu gün işləməyən: **193** · ehtiyat linklər: **202** · bir neçə keyfiyyətdə: **151**
+İşləyən: **420** · bu gün işləməyən: **196** · ehtiyat linklər: **202** · bir neçə keyfiyyətdə: **157**
 
 | Siyahı | İşləyən |
 |---|---|
 | Azərbaycan | 6 |
-| Türkiyə | 165 |
-| Rusiya | 250 |
+| Türkiyə | 163 |
+| Rusiya | 251 |
 
 ## Bu gün işləməyənlər (sabah yenidən yoxlanılacaq)
 
+- CBC (Azərbaycan)
 - CBC Sport (Azərbaycan)
 - KN Music TV (Azərbaycan)
 - Mədəniyyət TV Ⓢ (Azərbaycan)
@@ -20,8 +21,6 @@
 - 15+ Music (Rusiya)
 - 1HD Music Television (Rusiya)
 - 365 days TV (Rusiya)
-- A1 (Rusiya)
-- A2 (Rusiya)
 - Afontovo (Rusiya)
 - Amedia Hit (Rusiya)
 - Amedia Premium (Rusiya)
@@ -104,10 +103,10 @@
 - Match! Igra (Rusiya)
 - Match! Planeta (Rusiya)
 - Match! Strana (Rusiya)
-- Mezzo Live (Rusiya)
 - Millet (Rusiya)
 - Mini Disco (Rusiya)
 - Mir Seriala (Rusiya)
+- Moy mir (Rusiya)
 - Moya Planeta (Rusiya)
 - Mult (Rusiya)
 - Mult i muzyka (Rusiya)
@@ -180,6 +179,7 @@
 - viju Explore (Rusiya)
 - viju History (Rusiya)
 - viju Nature (Rusiya)
+- viju TV1000 action (Rusiya)
 - viju+ Sport (Rusiya)
 - Карусель Ⓢ (Rusiya)
 - Катунь 24 Ⓞ (Rusiya)
@@ -199,10 +199,13 @@
 - Disney Jr. (Türkiyə)
 - FX (Türkiyə)
 - TJK TV 2 (Türkiyə)
-- TRT 2 (Türkiyə)
 - TRT Belgesel (Türkiyə)
 - TRT Spor (Türkiyə)
 - TRT Spor 2 Ⓖ (Türkiyə)
+- beIN Sports 1 Turk (Türkiyə)
+- beIN Sports 2 Turk (Türkiyə)
+- beIN Sports 3 Turk (Türkiyə)
+- beIN Sports 4 Turk (Türkiyə)
 
 ## Səsi Android-də çıxmayanlar (səsli link tapılmadı)
 

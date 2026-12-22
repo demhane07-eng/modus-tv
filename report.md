@@ -1,12 +1,12 @@
-# Kanal hesabatı — 2026-12-21
+# Kanal hesabatı — 2026-12-22
 
-İşləyən: **420** · bu gün işləməyən: **196** · ehtiyat linklər: **202** · bir neçə keyfiyyətdə: **157**
+İşləyən: **439** · bu gün işləməyən: **177** · ehtiyat linklər: **202** · bir neçə keyfiyyətdə: **153**
 
 | Siyahı | İşləyən |
 |---|---|
 | Azərbaycan | 6 |
 | Türkiyə | 163 |
-| Rusiya | 251 |
+| Rusiya | 270 |
 
 ## Bu gün işləməyənlər (sabah yenidən yoxlanılacaq)
 
@@ -42,26 +42,7 @@
 - Channel 5 (Rusiya)
 - Che! (Rusiya)
 - Cinema (Rusiya)
-- City Eden AutoGid (Rusiya)
-- City Eden Birma Play (Rusiya)
-- City Eden Classic Music (Rusiya)
-- City Eden KinoAction (Rusiya)
-- City Eden KinoArt (Rusiya)
-- City Eden KinoAsia (Rusiya)
-- City Eden KinoDetektiv (Rusiya)
-- City Eden KinoDok (Rusiya)
-- City Eden KinoDrama (Rusiya)
-- City Eden KinoFantastika (Rusiya)
-- City Eden KinoKlassika (Rusiya)
-- City Eden KinoKomediya (Rusiya)
-- City Eden KinoMistika (Rusiya)
 - City Eden KinoSemya (Rusiya)
-- City Eden MedZdrav (Rusiya)
-- City Eden Play (Rusiya)
-- City Eden Recepty Gurmana (Rusiya)
-- City Eden Sirtaki TV (Rusiya)
-- City Eden TV (Rusiya)
-- City Eden TeleNovella (Rusiya)
 - Da Vinci (Rusiya)
 - Detvora+ (Rusiya)
 - DocuBox Russia (Rusiya)
@@ -106,7 +87,6 @@
 - Millet (Rusiya)
 - Mini Disco (Rusiya)
 - Mir Seriala (Rusiya)
-- Moy mir (Rusiya)
 - Moya Planeta (Rusiya)
 - Mult (Rusiya)
 - Mult i muzyka (Rusiya)
@@ -144,6 +124,7 @@
 - Sarafan (Rusiya)
 - Seven (Rusiya)
 - Simferopol 24 (Rusiya)
+- Sportivnyy (Rusiya)
 - Start Triumf (Rusiya)
 - TERRA (Rusiya)
 - TNT4 (Rusiya)
@@ -195,13 +176,13 @@
 - Тольятти 24 (Rusiya)
 - Al-Rafidain TV (Türkiyə)
 - BabyTV Turkiye (Türkiyə)
-- DHA (Türkiyə)
 - Disney Jr. (Türkiyə)
 - FX (Türkiyə)
 - TJK TV 2 (Türkiyə)
 - TRT Belgesel (Türkiyə)
 - TRT Spor (Türkiyə)
 - TRT Spor 2 Ⓖ (Türkiyə)
+- Tele 1 (Türkiyə)
 - beIN Sports 1 Turk (Türkiyə)
 - beIN Sports 2 Turk (Türkiyə)
 - beIN Sports 3 Turk (Türkiyə)

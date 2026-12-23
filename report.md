@@ -1,15 +1,16 @@
-# Kanal hesabatı — 2026-12-22
+# Kanal hesabatı — 2026-12-23
 
-İşləyən: **439** · bu gün işləməyən: **177** · ehtiyat linklər: **202** · bir neçə keyfiyyətdə: **153**
+İşləyən: **438** · bu gün işləməyən: **163** · ehtiyat linklər: **179** · bir neçə keyfiyyətdə: **153**
 
 | Siyahı | İşləyən |
 |---|---|
-| Azərbaycan | 6 |
-| Türkiyə | 163 |
-| Rusiya | 270 |
+| Azərbaycan | 5 |
+| Türkiyə | 162 |
+| Rusiya | 271 |
 
 ## Bu gün işləməyənlər (sabah yenidən yoxlanılacaq)
 
+- Baku TV (Azərbaycan)
 - CBC (Azərbaycan)
 - CBC Sport (Azərbaycan)
 - KN Music TV (Azərbaycan)
@@ -36,18 +37,16 @@
 - BRIDGE Soul (Rusiya)
 - BRIDGE Symphony (Rusiya)
 - BRIDGE Vostok (Rusiya)
-- Big Planet (Rusiya)
 - Bober (Rusiya)
 - Boks TV (Rusiya)
 - Channel 5 (Rusiya)
 - Che! (Rusiya)
 - Cinema (Rusiya)
 - City Eden KinoSemya (Rusiya)
-- Da Vinci (Rusiya)
+- City Eden TeleNovella (Rusiya)
 - Detvora+ (Rusiya)
 - DocuBox Russia (Rusiya)
 - Dom kino Premium (Rusiya)
-- Domashnie Zhivotnye (Rusiya)
 - Domashniy (Rusiya)
 - Don 24 (Rusiya)
 - English Class (Rusiya)
@@ -57,7 +56,6 @@
 - FAN (Rusiya)
 - Fashion&LifeStyle (Rusiya)
 - Feniks plus Kino (Rusiya)
-- Friday! International Kazakhstan (Rusiya)
 - Gorodskoy telekanal (Rusiya)
 - Gulli Girl (Rusiya)
 - Hollywood (Rusiya)
@@ -66,15 +64,11 @@
 - Istoriya (Rusiya)
 - KHL (Rusiya)
 - Kino 24 (Rusiya)
-- KinoHit (Rusiya)
 - KinoSat (Rusiya)
-- Kinokomedija (Rusiya)
 - Kinopokaz (Rusiya)
-- Kinosvidanie (Rusiya)
 - Komedia (Rusiya)
 - Kto est kto (Rusiya)
 - LDPR TV (Rusiya)
-- Lapki Live (Rusiya)
 - Legendarnyy 24 (Rusiya)
 - LenTV24 (Rusiya)
 - MCM Top (Rusiya)
@@ -82,7 +76,6 @@
 - Match! Arena (Rusiya)
 - Match! Boets (Rusiya)
 - Match! Igra (Rusiya)
-- Match! Planeta (Rusiya)
 - Match! Strana (Rusiya)
 - Millet (Rusiya)
 - Mini Disco (Rusiya)
@@ -91,8 +84,9 @@
 - Mult (Rusiya)
 - Mult i muzyka (Rusiya)
 - Muzyka Pervogo (Rusiya)
+- NTV Sledstviye veli (Rusiya)
 - National Geographic (Rusiya)
-- National Geographic Wild (Rusiya)
+- National Geographic Wild HD (Rusiya)
 - Nostalgia (Rusiya)
 - O! International (Rusiya)
 - OTR (Rusiya)
@@ -108,37 +102,31 @@
 - Radio Shanson (Rusiya)
 - Retro (Rusiya)
 - Rodnoe Kino (Rusiya)
-- Rossiya 1 Vainah (Rusiya)
 - Rus (Rusiya)
 - Russian Extreme (Rusiya)
 - Russkiy Bestseller (Rusiya)
 - Russkiy Detektiv (Rusiya)
 - Russkiy Illusion (Rusiya)
-- Rybalka i okhota (Rusiya)
 - Ryzhiy (Rusiya)
 - SONGTV Russia (Rusiya)
 - START Air (Rusiya)
-- START World (Rusiya)
 - STS kids (Rusiya)
 - Saphire (Rusiya)
 - Sarafan (Rusiya)
 - Seven (Rusiya)
 - Simferopol 24 (Rusiya)
-- Sportivnyy (Rusiya)
 - Start Triumf (Rusiya)
 - TERRA (Rusiya)
 - TNT4 (Rusiya)
-- TNV-Planet (Rusiya)
 - TV-3 (Rusiya)
 - TVK (Rusiya)
 - Teatr (Rusiya)
 - Teleputeshestviya (Rusiya)
 - TiJi (Rusiya)
 - Tochka TV (Rusiya)
-- Tochka otryva (Rusiya)
 - Travel+Adventure (Rusiya)
 - Unikum (Rusiya)
-- V gostyakh u skazki (Rusiya)
+- Univer TV (Rusiya)
 - Velvet. European Movies (Rusiya)
 - Velvet. Golden Collection (Rusiya)
 - Velvet. Mentovskiye Serialy (Rusiya)
@@ -154,17 +142,14 @@
 - Zhivaya Planeta (Rusiya)
 - Zhivi! (Rusiya)
 - Zoo TV (Rusiya)
-- Zoopark (Rusiya)
 - alpha Cinema (Rusiya)
 - o2tv (Rusiya)
-- viju Explore (Rusiya)
 - viju History (Rusiya)
-- viju Nature (Rusiya)
-- viju TV1000 action (Rusiya)
 - viju+ Sport (Rusiya)
 - Карусель Ⓢ (Rusiya)
 - Катунь 24 Ⓞ (Rusiya)
 - Матч ТВ Ⓢ (Rusiya)
+- Матч! Планета Ⓢ (Rusiya)
 - Небеса ТВ7 Ⓢ (Rusiya)
 - Пятница! Ⓢ (Rusiya)
 - Пятый канал Ⓢ (Rusiya)
@@ -174,19 +159,20 @@
 - Смотрим: Тайны (Rusiya)
 - Спас Ⓢ (Rusiya)
 - Тольятти 24 (Rusiya)
+- ATV (Türkiyə)
 - Al-Rafidain TV (Türkiyə)
 - BabyTV Turkiye (Türkiyə)
+- Bir TV (Türkiyə)
+- DHA (Türkiyə)
 - Disney Jr. (Türkiyə)
+- ETV Manisa (Türkiyə)
 - FX (Türkiyə)
+- Semerkand TV (Türkiyə)
 - TJK TV 2 (Türkiyə)
 - TRT Belgesel (Türkiyə)
 - TRT Spor (Türkiyə)
 - TRT Spor 2 Ⓖ (Türkiyə)
-- Tele 1 (Türkiyə)
-- beIN Sports 1 Turk (Türkiyə)
-- beIN Sports 2 Turk (Türkiyə)
-- beIN Sports 3 Turk (Türkiyə)
-- beIN Sports 4 Turk (Türkiyə)
+- Thaqalayn TV (Türkiyə)
 
 ## Səsi Android-də çıxmayanlar (səsli link tapılmadı)
 
@@ -201,6 +187,7 @@
 - Amedia Hit (Rusiya) · son işləmə: 2026-11-19
 - Amedia Premium (Rusiya) · son işləmə: heç vaxt
 - BBC Earth Turkiye (Türkiyə) · son işləmə: heç vaxt
+- BRIDGE Classic (Rusiya) · son işləmə: 2026-11-22
 - BRIDGE Deluxe (Rusiya) · son işləmə: 2026-11-19
 - BabyTV Turkiye (Türkiyə) · son işləmə: heç vaxt
 - Bursa TV (Türkiyə) · son işləmə: heç vaxt
@@ -212,6 +199,7 @@
 - DocuBox Russia (Rusiya) · son işləmə: heç vaxt
 - Don 24 (Rusiya) · son işləmə: heç vaxt
 - English Class (Rusiya) · son işləmə: heç vaxt
+- Extreme Sports Channel (Rusiya) · son işləmə: 2026-11-22
 - FAN (Rusiya) · son işləmə: 2026-11-19
 - FX (Türkiyə) · son işləmə: heç vaxt
 - Fashion&LifeStyle (Rusiya) · son işləmə: 2026-11-19
@@ -219,6 +207,7 @@
 - GZT (Türkiyə) · son işləmə: heç vaxt
 - Gorodskoy telekanal (Rusiya) · son işləmə: heç vaxt
 - Hollywood (Rusiya) · son işləmə: heç vaxt
+- India (Rusiya) · son işləmə: 2026-11-22
 - Kanal 33 (Türkiyə) · son işləmə: heç vaxt
 - Kanal 34 (Türkiyə) · son işləmə: heç vaxt
 - Kanal Hayat (Türkiyə) · son işləmə: heç vaxt
@@ -233,8 +222,10 @@
 - Mezzo Live (Rusiya) · son işləmə: 2026-11-19
 - Millet (Rusiya) · son işləmə: heç vaxt
 - MovieSmart Turk (Türkiyə) · son işləmə: heç vaxt
+- Moya Planeta (Rusiya) · son işləmə: 2026-11-22
 - Mult i muzyka (Rusiya) · son işləmə: 2026-11-19
 - National Geographic Wild (Türkiyə) · son işləmə: heç vaxt
+- National Geographic Wild HD (Rusiya) · son işləmə: 2026-11-22
 - Natural TV (Türkiyə) · son işləmə: heç vaxt
 - Okko Futbol (Rusiya) · son işləmə: 2026-11-17
 - Patriot (Rusiya) · son işləmə: heç vaxt
@@ -283,6 +274,7 @@
 - İctimai TV Ⓢ (Azərbaycan) · son işləmə: heç vaxt
 - Катунь 24 Ⓞ (Rusiya) · son işləmə: heç vaxt
 - Матч ТВ Ⓢ (Rusiya) · son işləmə: heç vaxt
+- Матч! Планета Ⓢ (Rusiya) · son işləmə: 2026-11-22
 - Небеса ТВ7 Ⓢ (Rusiya) · son işləmə: heç vaxt
 - Пятница! Ⓢ (Rusiya) · son işləmə: heç vaxt
 - Пятый канал Ⓢ (Rusiya) · son işləmə: heç vaxt

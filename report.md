@@ -1,16 +1,15 @@
-# Kanal hesabatı — 2026-12-23
+# Kanal hesabatı — 2026-12-24
 
-İşləyən: **438** · bu gün işləməyən: **163** · ehtiyat linklər: **179** · bir neçə keyfiyyətdə: **153**
+İşləyən: **440** · bu gün işləməyən: **161** · ehtiyat linklər: **181** · bir neçə keyfiyyətdə: **159**
 
 | Siyahı | İşləyən |
 |---|---|
-| Azərbaycan | 5 |
-| Türkiyə | 162 |
-| Rusiya | 271 |
+| Azərbaycan | 6 |
+| Türkiyə | 161 |
+| Rusiya | 273 |
 
 ## Bu gün işləməyənlər (sabah yenidən yoxlanılacaq)
 
-- Baku TV (Azərbaycan)
 - CBC (Azərbaycan)
 - CBC Sport (Azərbaycan)
 - KN Music TV (Azərbaycan)
@@ -43,7 +42,6 @@
 - Che! (Rusiya)
 - Cinema (Rusiya)
 - City Eden KinoSemya (Rusiya)
-- City Eden TeleNovella (Rusiya)
 - Detvora+ (Rusiya)
 - DocuBox Russia (Rusiya)
 - Dom kino Premium (Rusiya)
@@ -84,7 +82,6 @@
 - Mult (Rusiya)
 - Mult i muzyka (Rusiya)
 - Muzyka Pervogo (Rusiya)
-- NTV Sledstviye veli (Rusiya)
 - National Geographic (Rusiya)
 - National Geographic Wild HD (Rusiya)
 - Nostalgia (Rusiya)
@@ -99,6 +96,7 @@
 - RTG TV (Rusiya)
 - RU.TV Kids (Rusiya)
 - RZD TV (Rusiya)
+- Radio 1 (Rusiya)
 - Radio Shanson (Rusiya)
 - Retro (Rusiya)
 - Rodnoe Kino (Rusiya)
@@ -126,7 +124,6 @@
 - Tochka TV (Rusiya)
 - Travel+Adventure (Rusiya)
 - Unikum (Rusiya)
-- Univer TV (Rusiya)
 - Velvet. European Movies (Rusiya)
 - Velvet. Golden Collection (Rusiya)
 - Velvet. Mentovskiye Serialy (Rusiya)
@@ -172,7 +169,8 @@
 - TRT Belgesel (Türkiyə)
 - TRT Spor (Türkiyə)
 - TRT Spor 2 Ⓖ (Türkiyə)
-- Thaqalayn TV (Türkiyə)
+- Tele 1 (Türkiyə)
+- Ton TV (Türkiyə)
 
 ## Səsi Android-də çıxmayanlar (səsli link tapılmadı)
 
@@ -272,6 +270,7 @@
 - Zoo TV (Rusiya) · son işləmə: heç vaxt
 - alpha Cinema (Rusiya) · son işləmə: heç vaxt
 - İctimai TV Ⓢ (Azərbaycan) · son işləmə: heç vaxt
+- Карусель Ⓢ (Rusiya) · son işləmə: 2026-11-23
 - Катунь 24 Ⓞ (Rusiya) · son işləmə: heç vaxt
 - Матч ТВ Ⓢ (Rusiya) · son işləmə: heç vaxt
 - Матч! Планета Ⓢ (Rusiya) · son işləmə: 2026-11-22

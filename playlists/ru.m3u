@@ -1,8 +1,8 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,http://epg.one/ru.xml.gz"
 #EXTINF:-1 tvg-id="2x2.ru" tvg-logo="https://i.imgur.com/fhQFLEl.png" group-title="Entertainment" x-list="Rusiya" x-native-name="Дважды два",2x2
 #EXTALT:https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https
-#EXTALT:http://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8
 #EXTALT:http://176.118.197.101/2x2/index.m3u8
+#EXTALT:http://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8
 http://185.23.80.23:8080/2x2/index.m3u8
 #EXTINF:-1 tvg-id="3ABNRussia.ru" tvg-logo="https://i.imgur.com/4fhBbam.png" group-title="Religious" x-list="Rusiya" x-native-name="Три Ангела",3ABN Russia
 https://hls.tv.3angels.ru/stream.m3u8
@@ -80,7 +80,6 @@ http://bst.bratsk.ru/hls/bst2/index.m3u8
 #EXTINF:-1 tvg-id="Carousel.ru" tvg-logo="https://i.imgur.com/4wmnx1W.png" group-title="Kids" x-list="Rusiya" x-native-name="Карусель",Carousel
 #EXTALT:https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
 #EXTALT:http://185.37.150.46/Karusel/index.m3u8
-#EXTALT:http://31.148.5.241/kanal_8/index.m3u8
 #EXTALT:http://88.212.15.50/live/test_karusel/playlist.m3u8
 https://stream.russian-tv.com/stream?channel=karusel
 #EXTINF:-1 tvg-id="CartoonClassics.ru" tvg-logo="https://sales.planbkino.tv//b/c/471.png" group-title="Kids" x-list="Rusiya",Cartoon Classics
@@ -88,6 +87,10 @@ http://88.218.242.237:8001/Cartoon_Classics
 #EXTINF:-1 tvg-id="Channel4.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/00/Channel4_logo.jpg" group-title="General" x-list="Rusiya" x-native-name="Четвёртый канал",Channel 4
 #EXTALT:https://river-3-370.rtbcdn.ru/stream/genetta-316.m9.rutube.ru/60Ro5OWl7WWOswbVMQlqFw/1795975765/c6f66b644424c117f41e48062719ceed/576p_stream.m3u8
 http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8
+#EXTINF:-1 tvg-id="Channel5.ru" tvg-logo="https://i.imgur.com/PQhMXOZ.png" group-title="General" x-list="Rusiya" x-native-name="Пятый канал",Channel 5
+#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+https://streaming.televizor-24-tochka.ru/live/8.m3u8
 #EXTINF:-1 tvg-id="Channel8.ru" tvg-logo="https://i.imgur.com/nUSx1jF.png" group-title="Entertainment" x-list="Rusiya" x-native-name="8 канал",Channel 8
 #EXTALT:http://tshift-1.telecoma.tv/8channel/index.m3u8
 #EXTALT:http://45.11.139.43:8555/8kanal/index.m3u8
@@ -102,49 +105,23 @@ https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=20
 #EXTALT:https://streaming.thestream.cyou/live/7004.m3u8
 https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8
 #EXTINF:-1 tvg-id="ChannelOne.ru" tvg-logo="https://uut-telecom.ru/wp-content/uploads/2021/12/pervyj-hd.png" group-title="General" x-list="Rusiya" x-native-name="Первый канал",Channel One
+#EXTALT:http://94.250.255.172/ptv/vitrina/ch.php?id=aHR0cHM6Ly9tZWRpYS5tZWRpYXZpdHJpbmEucnUvYmFsYW5jZXIvdjMvMXR2LzF0dmNoL3N0cmVhbXMuanNvbg
 #EXTALT:https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8
 #EXTALT:http://178.217.49.7/1/index.m3u8
 #EXTALT:http://31.148.48.15/Pervii_kanal_HD/index.m3u8
-#EXTALT:https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
 https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8
 #EXTINF:-1 tvg-id="Channel16.ru" tvg-logo="https://i.imgur.com/7tNDKHe.png" group-title="General" x-list="Rusiya" x-native-name="Канал-16",Channel-16
 http://serv25.vintera.tv:8081/test/k16/playlist.m3u8
-#EXTINF:-1 tvg-id="CityEdenAutoGid.ru" tvg-logo="https://i.imgur.com/qpe8L27.png" group-title="Auto" x-list="Rusiya" x-native-name="Сити Эдем АвтоГид",City Eden AutoGid
-https://cityeden.catcast.tv/content/47515/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenBirmaPlay.ru" tvg-logo="https://i.imgur.com/38Q5L5W.png" group-title="Music" x-list="Rusiya" x-native-name="Сити Эдем Бирма Play",City Eden Birma Play
-https://cityeden.catcast.tv/content/34364/index.m3u8
 #EXTINF:-1 tvg-id="CityEdenClassicMusic.ru" tvg-logo="https://i.imgur.com/l7BE8l6.png" group-title="Music" x-list="Rusiya" x-native-name="Сити Эдем Классическая Музыка",City Eden Classic Music
 https://cityeden.catcast.tv/content/47400/index.m3u8
 #EXTINF:-1 tvg-id="CityEdenKinoAction.ru" tvg-logo="https://i.imgur.com/uuzuvD0.png" group-title="Movies" x-list="Rusiya" x-native-name="Сити Эдем КиноЭкшен",City Eden KinoAction
 https://cityeden.catcast.tv/content/41333/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenKinoArt.ru" tvg-logo="https://i.imgur.com/67CWCtz.png" group-title="Movies" x-list="Rusiya" x-native-name="Сити Эдем КиноАрт",City Eden KinoArt
-https://cityeden.catcast.tv/content/38398/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenKinoAsia.ru" tvg-logo="https://i.imgur.com/gaket4B.png" group-title="Movies" x-list="Rusiya" x-native-name="Сити Эдем КиноАзия",City Eden KinoAsia
-https://cityeden.catcast.tv/content/34393/index.m3u8
 #EXTINF:-1 tvg-id="CityEdenKinoDetektiv.ru" tvg-logo="https://i.imgur.com/9rKHwBV.png" group-title="Movies" x-list="Rusiya" x-native-name="Сити Эдем КиноДетектив",City Eden KinoDetektiv
 https://cityeden.catcast.tv/content/41327/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenKinoDok.ru" tvg-logo="https://i.imgur.com/itRbMX3.png" group-title="Documentary" x-list="Rusiya" x-native-name="Сити Эдем КиноДок",City Eden KinoDok
-https://cityeden.catcast.tv/content/38354/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenKinoDrama.ru" tvg-logo="https://i.imgur.com/29ddffh.png" group-title="Movies" x-list="Rusiya" x-native-name="Сити Эдем КиноДрама",City Eden KinoDrama
-https://cityeden.catcast.tv/content/45269/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenKinoFantastika.ru" tvg-logo="https://i.imgur.com/I64FeIO.png" group-title="Movies" x-list="Rusiya" x-native-name="Сити Эдем КиноФантастика",City Eden KinoFantastika
-https://cityeden.catcast.tv/content/45268/index.m3u8
 #EXTINF:-1 tvg-id="CityEdenKinoKlassika.ru" tvg-logo="https://i.imgur.com/0qGCS1S.png" group-title="Movies" x-list="Rusiya" x-native-name="Сити Эдем КиноКлассика",City Eden KinoKlassika
 https://cityeden.catcast.tv/content/34185/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenKinoKomediya.ru" tvg-logo="https://i.imgur.com/Aga2XVA.png" group-title="Movies" x-list="Rusiya" x-native-name="Сити Эдем КиноКомедия",City Eden KinoKomediya
-https://cityeden.catcast.tv/content/41331/index.m3u8
 #EXTINF:-1 tvg-id="CityEdenKinoMistika.ru" tvg-logo="https://i.imgur.com/s1Pid0K.png" group-title="Movies" x-list="Rusiya" x-native-name="Сити Эдем КиноМистика",City Eden KinoMistika
 https://cityeden.catcast.tv/content/40783/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenMedZdrav.ru" tvg-logo="https://i.imgur.com/BM4E0Kr.png" group-title="Lifestyle" x-list="Rusiya" x-native-name="Сити Эдем МедЗдрав",City Eden MedZdrav
-https://cityeden.catcast.tv/content/47519/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenPlay.ru" tvg-logo="https://i.imgur.com/ozEqob9.png" group-title="Music" x-list="Rusiya" x-native-name="Сити Эдем Play",City Eden Play
-https://cityeden.catcast.tv/content/34100/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenReceptyGurmana.ru" tvg-logo="https://i.imgur.com/wR0pvRc.png" group-title="Cooking" x-list="Rusiya" x-native-name="Сити Эдем Рецепты Гурмана",City Eden Recepty Gurmana
-https://cityeden.catcast.tv/content/47516/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenSirtakiTV.ru" tvg-logo="https://i.imgur.com/V3MTfyc.png" group-title="Music" x-list="Rusiya" x-native-name="Сити Эдем Сиртаки ТВ",City Eden Sirtaki TV
-https://cityeden.catcast.tv/content/46421/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenTeleNovella.ru" tvg-logo="https://i.imgur.com/mT5liTh.png" group-title="Series" x-list="Rusiya" x-native-name="Сити Эдем ТелеНовелла",City Eden TeleNovella
-https://cityeden.catcast.tv/content/46209/index.m3u8
 #EXTINF:-1 tvg-id="CityEdenTV.ru" tvg-logo="https://i.imgur.com/X9kACKi.png" group-title="General" x-list="Rusiya" x-native-name="Сити Эдем TV",City Eden TV
 https://cityeden.catcast.tv/content/34246/index.m3u8
 #EXTINF:-1 tvg-id="Crimea24.ru" tvg-logo="https://i.imgur.com/k4C0uvp.png" group-title="News" x-list="Rusiya" x-native-name="Крым 24",Crimea 24
@@ -162,6 +139,11 @@ http://178.134.1.158:8081/doktor/index.m3u8
 #EXTINF:-1 tvg-id="Domkino.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png" group-title="Movies" x-list="Rusiya" x-native-name="Дом кино",Dom kino
 #EXTALT:http://88.212.15.50/live/test_dom_kino/playlist.m3u8
 http://185.121.1.163:8083/DomKino/index.m3u8
+#EXTINF:-1 tvg-id="Domashniy.ru" tvg-logo="https://i.imgur.com/WaLwOyt.jpeg" group-title="Lifestyle" x-list="Rusiya" x-native-name="Dомашний",Domashniy
+#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+#EXTALT:http://ott-cdn.ucom.am/s88/index.m3u8
+https://streaming.televizor-24-tochka.ru/live/17.m3u8
 #EXTINF:-1 tvg-id="Dorama.ru" tvg-logo="https://i.imgur.com/ZH5LuXU.png" group-title="Movies" x-list="Rusiya" x-native-name="Дорама",Dorama
 https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="DumaTV.ru" tvg-logo="https://i.imgur.com/JvlO3PU.png" group-title="Legislative" x-list="Rusiya" x-native-name="Дума ТВ",Duma TV
@@ -187,8 +169,6 @@ http://185.121.1.163:8083/THTMusic/index.m3u8
 #EXTALT:https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8
 https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8
 #EXTINF:-1 tvg-id="Friday.ru" tvg-logo="https://antifriz.tv/storage/images/pack_logos/71e74d77d2a9f55f496870623e5f7203.png" group-title="Entertainment" x-list="Rusiya" x-native-name="Пятница!",Friday!
-#EXTALT:http://31.148.5.241/kanal_16/index.m3u8
-#EXTALT:http://flussonic.linkintel.ru/Pyatnica/index.m3u8
 https://vod.tuva.ru/friday/index.m3u8
 #EXTINF:-1 tvg-id="GovoritMoskva.ru" tvg-logo="https://i.imgur.com/z2mxf3E.png" group-title="News" x-list="Rusiya" x-native-name="Говорит Москва",Govorit Moskva
 https://video.govoritmoskva.ru/rufm/index.m3u8
@@ -223,7 +203,6 @@ http://kino-1.catcast.tv/content/38617/index.m3u8
 #EXTALT:https://vod.tuva.ru/kinotv/index.m3u8
 #EXTALT:http://31.148.48.15/Kino_TV_HD/index.m3u8
 #EXTALT:http://176.118.197.101/KinoTvHD/playlist.m3u8
-#EXTALT:http://flussonic.linkintel.ru/kino-tv/index.m3u8
 http://185.121.1.163:8083/KinoTV/index.m3u8
 #EXTINF:-1 tvg-id="Kinoman.ru" tvg-logo="https://i.imgur.com/38yMv7L.png" group-title="Movies" x-list="Rusiya" x-native-name="Киноман",Kinoman
 http://185.121.1.163:8083/Kinoman/index.m3u8
@@ -254,7 +233,6 @@ https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
 #EXTINF:-1 tvg-id="KurajTV.ru" tvg-logo="https://i.imgur.com/hZXBD9F.png" group-title="General" x-list="Rusiya" x-native-name="Курай-ТВ",Kuraj-TV
 https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8
 #EXTINF:-1 tvg-id="KVNTV.ru" tvg-logo="https://i.imgur.com/Vw3LFLX.png" group-title="Comedy" x-list="Rusiya" x-native-name="КВН ТВ",KVN TV
-#EXTALT:http://178.124.179.122:8080/KVN-TV/index.m3u8
 https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="Leomax24.ru" tvg-logo="https://i.imgur.com/qU9ohQu.png" group-title="Shop" x-list="Rusiya",Leomax 24
 https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8
@@ -269,8 +247,6 @@ https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 #EXTINF:-1 tvg-id="MatchUltra.ru" tvg-logo="https://www.kartina.tv/media/news/images/News/SEO/kanal-match-ultra.jpg" group-title="Sports" x-list="Rusiya" x-native-name="Матч! Ультра",Match! Ultra
 #EXTALT:http://tv.tuva.ru/machtv/index.m3u8
-#EXTALT:http://31.148.5.241/kanal_3/index.m3u8
-#EXTALT:http://flussonic.linkintel.ru/match/index.m3u8
 http://45.132.87.69:8080/match/index.m3u8
 #EXTINF:-1 tvg-id="Ministerstvoidey.ru" tvg-logo="https://i.imgur.com/3P0uvHD.png" group-title="Culture" x-list="Rusiya" x-native-name="Министерство идей",Ministerstvo idey
 https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
@@ -304,9 +280,8 @@ http://hls.volgograd1vtv.cdnvideo.ru/volgograd1vtv/volgograd1vtv.sdp/playlist.m3
 #EXTINF:-1 tvg-id="MuzSoyuz.ru" tvg-logo="https://i.imgur.com/Puk1Bhx.png" group-title="Music" x-list="Rusiya" x-native-name="Муз Союз",Muz Soyuz
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
 #EXTINF:-1 tvg-id="MuzTV.ru" tvg-logo="https://i.imgur.com/BtqrHmz.png" group-title="Music" x-list="Rusiya" x-native-name="Муз-ТВ",Muz-TV
-#EXTALT:http://31.148.5.241/kanal_20/index.m3u8
-#EXTALT:https://streaming102.interskytech.com/live/618.m3u8
 #EXTALT:http://46.32.176.50/muztv/index.m3u8
+#EXTALT:https://streaming102.interskytech.com/live/618.m3u8
 #EXTALT:http://185.71.81.6:8080/20/index.m3u8
 http://185.121.1.163:8083/MUZTV/index.m3u8
 #EXTINF:-1 tvg-id="Muzhskoekino.ru" tvg-logo="https://i.imgur.com/8RN3tQC.png" group-title="Movies" x-list="Rusiya" x-native-name="Мужское кино",Muzhskoe kino
@@ -352,7 +327,7 @@ https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
 #EXTALT:https://cdn.ntv.ru/ntv2/playlist.m3u8
 #EXTALT:https://cdn.ntv.ru/ntv4/playlist.m3u8
 #EXTALT:https://cdn.ntv.ru/ntv7/playlist.m3u8
-#EXTALT:https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https
+#EXTALT:https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8
 https://cdn.ntv.ru/ntv1/playlist.m3u8
 #EXTINF:-1 tvg-id="NTVLaw.ru" tvg-logo="https://i.imgur.com/3ChnWGg.png" group-title="Undefined" x-list="Rusiya" x-native-name="НТВ Право",NTV Law
 https://cdn.ntv.ru/th_pravo/playlist.m3u8
@@ -401,6 +376,8 @@ https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
 https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8
 #EXTINF:-1 tvg-id="Prosveshchenie.ru" tvg-logo="https://i.imgur.com/uppFhhq.png" group-title="Undefined" x-list="Rusiya" x-native-name="Просвещение",Prosveshchenie
 http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
+#EXTINF:-1 tvg-id="Radio1.ru" tvg-logo="https://radiopotok.ru/f/station/512/1812.png" group-title="General" x-list="Rusiya" x-native-name="Радио 1",Radio 1
+https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8
 #EXTINF:-1 tvg-id="RadioMir.by" tvg-logo="https://pbs.twimg.com/profile_images/1902997619724480512/jY6I1qIH_400x400.jpg" group-title="General" x-list="Rusiya" x-native-name="Радио Мир",Radio Mir
 https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioRossii.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Radio_Rossii_logo.svg/1920px-Radio_Rossii_logo.svg.png" group-title="General" x-list="Rusiya" x-native-name="Радио России",Radio Rossii
@@ -418,10 +395,8 @@ http://online-video.rbc.ru/online2/rbctv.m3u8
 #EXTALT:http://s55766.cdn.ngenix.net/s55766-media-origin/rline_low/index.m3u8
 http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
 #EXTINF:-1 tvg-id="RENTV.ru" tvg-logo="https://iks-online.net/storage/2018/07/REN-TV-HD.png" group-title="General" x-list="Rusiya" x-native-name="РЕН ТВ",REN TV
-#EXTALT:http://31.148.5.241/kanal_11/index.m3u8
-#EXTALT:https://streaming.televizor-24-tochka.ru/live/14.m3u8
 #EXTALT:http://31.148.48.15/REN-TV/index.m3u8
-#EXTALT:http://flussonic.linkintel.ru/ren_tv/index.m3u8
+#EXTALT:https://streaming.televizor-24-tochka.ru/live/14.m3u8
 http://185.23.80.23:8080/REN/index.m3u8
 #EXTINF:-1 tvg-id="Rossiya1Vainah.ru" tvg-logo="https://i.imgur.com/GnbNG0r.png" group-title="General" x-list="Rusiya" x-native-name="Россия 1 Вайнах",Rossiya 1 Vainah
 #EXTVLCOPT:http-referrer=https://gtrkvainah.ru/
@@ -437,8 +412,8 @@ https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
 #EXTALT:https://s70378.cdn.ngenix.net/rtvi/index.m3u8
 https://shift03.isp.bg/RTVi/index.m3u8
 #EXTINF:-1 tvg-id="RUTV.ru" tvg-logo="https://rutv.by/wp-content/uploads/2020/09/logo.png" group-title="Music" x-list="Rusiya" x-native-name="РУ.ТВ",RU.TV
-#EXTALT:http://185.121.1.163:8083/RuTV/index.m3u8
-https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
+#EXTALT:https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
+http://185.121.1.163:8083/RuTV/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" tvg-logo="https://uut-telecom.ru/wp-content/uploads/2021/12/rossiya-1-hd.png" group-title="General" x-list="Rusiya" x-native-name="Россия-1",Russia-1
 #EXTALT:https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8
 #EXTALT:https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8
@@ -452,11 +427,13 @@ http://edge02.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8
 #EXTALT:https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8
 https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
 #EXTINF:-1 tvg-id="RussiaK.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" group-title="Culture" x-list="Rusiya" x-native-name="Россия-К",Russia-K
+#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+#EXTALT:https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
 #EXTALT:https://stream.smotrim.ru/hls2/russia_k_dubl1/playlist_5.m3u8
 #EXTALT:https://stream.smotrim.ru/hls2/russia_k_dubl2/playlist_5.m3u8
 #EXTALT:https://stream.smotrim.ru/hls2/russia_k_dubl3/playlist_5.m3u8
-#EXTALT:https://stream.smotrim.ru/hls2/russia_k/playlist_5.m3u8
-https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
+https://streaming.televizor-24-tochka.ru/live/9.m3u8
 #EXTINF:-1 tvg-id="Russkiyroman.ru" tvg-logo="https://i.imgur.com/cQN0P2B.png" group-title="Movies" x-list="Rusiya" x-native-name="Русский роман",Russkiy roman
 #EXTALT:http://31.148.48.15/Russkiy_Roman_HD/index.m3u8
 https://vod.tuva.ru/rusroman/index.m3u8
@@ -540,13 +517,9 @@ https://stream.smotrim.ru/hls/solovievlive/playlist.m3u8?entity=channel&id=292&s
 #EXTINF:-1 tvg-id="Soyuz.ru" tvg-logo="https://i.imgur.com/w3OewHc.png" group-title="Religious" x-list="Rusiya" x-native-name="Союз",Soyuz
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
 #EXTINF:-1 tvg-id="Soyuzny.ru" tvg-logo="https://www.mtis.by/upload/medialibrary/717/v07nk6rmf6m1mno8ujhbkcg8nstkfjgv/Slide%2016_9%20-%2050.png" group-title="General" x-list="Rusiya" x-native-name="Союзный",Soyuzny
-#EXTALT:http://178.124.179.122:8080/TRO/index.m3u8
 https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8
 #EXTINF:-1 tvg-id="Spas.ru" tvg-logo="https://i.imgur.com/yY39nMg.png" group-title="Religious" x-list="Rusiya" x-native-name="Спас",Spas
-#EXTALT:http://31.148.5.241/kanal_12/index.m3u8
 https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
-#EXTINF:-1 tvg-id="Sportivnyy.ru" tvg-logo="https://i.imgur.com/ujS6mMo.png" group-title="Sports" x-list="Rusiya" x-native-name="Спортивный",Sportivnyy
-https://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 tvg-id="StarCinema.ru" tvg-logo="https://i.imgur.com/5sis895.png" group-title="Movies" x-list="Rusiya",Star Cinema
 https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="StarFamily.ru" tvg-logo="https://i.imgur.com/eGuGHnZ.png" group-title="Movies" x-list="Rusiya",Star Family
@@ -555,18 +528,17 @@ https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
 #EXTALT:http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8
 https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="STS.ru" tvg-logo="https://i.imgur.com/ilUzAeb.png" group-title="Family" x-list="Rusiya" x-native-name="СТС",STS
-#EXTALT:http://31.148.5.241/kanal_13/index.m3u8
-#EXTALT:http://ott-cdn.ucom.am/s52/04.m3u8
 #EXTALT:http://176.118.197.101/CTC/index.m3u8
-#EXTALT:http://flussonic.linkintel.ru/sts/index.m3u8
+#EXTALT:http://ott-cdn.ucom.am/s52/04.m3u8
+#EXTALT:http://45.153.24.78/STS/index.m3u8
 http://tshift-1.telecoma.tv/sts/index.m3u8
 #EXTINF:-1 tvg-id="STSLove.ru" tvg-logo="https://i.imgur.com/YBVZoDd.png" group-title="Family" x-list="Rusiya" x-native-name="СТС Love",STS Love
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Fashion_TV/HLSv3-FTA/Fashion_TV.m3u8
 #EXTINF:-1 tvg-id="Subbota.ru" tvg-logo="https://i.imgur.com/nsk8PpB.png" group-title="Entertainment" x-list="Rusiya" x-native-name="Суббота!",Subbota!
-#EXTALT:http://217.114.191.150/Subbota/index.m3u8
+#EXTALT:https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https
 #EXTALT:http://46.32.176.50/subbota/index.m3u8
-https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https
+http://217.114.191.150/Subbota/index.m3u8
 #EXTINF:-1 tvg-id="SuperGeroi.ru" tvg-logo="https://i.imgur.com/c0zZUR1.png" group-title="Kids" x-list="Rusiya" x-native-name="СуперГерои",SuperGeroi
 #EXTALT:http://31.148.48.15/Malish_TV/index.m3u8
 http://109.94.1.3:8080/132/index.m3u8
@@ -596,10 +568,9 @@ https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772a
 #EXTINF:-1 tvg-id="TKR.ru" tvg-logo="https://i.imgur.com/VqtPB7L.png" group-title="Undefined" x-list="Rusiya" x-native-name="ТКР",TKR
 http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TNT.ru" tvg-logo="https://i.ibb.co/HDmdRFR1/N-Baltic-2025.webp" group-title="Entertainment" x-list="Rusiya" x-native-name="ТНТ",TNT
-#EXTALT:http://31.148.5.241/kanal_19/index.m3u8
+#EXTALT:http://176.118.197.101/THT/index.m3u8
 #EXTALT:http://45.153.24.78/TNT/index.m3u8
 #EXTALT:http://ott-cdn.ucom.am/s19/index.m3u8
-#EXTALT:http://176.118.197.101/THT/index.m3u8
 https://streaming.thestream.cyou/live/38-req_offset_28000000-req_window_0k_v5.m3u8
 #EXTINF:-1 tvg-id="TNVPlanet.ru" tvg-logo="https://i.imgur.com/ijA1zDw.png" group-title="Undefined" x-list="Rusiya" x-native-name="ТНВ-Планета",TNV-Planet
 https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8
@@ -620,8 +591,8 @@ http://185.23.80.23:8080/TVBRICS/index.m3u8
 #EXTINF:-1 tvg-id="TVCentr.ru" tvg-logo="https://www.moscow-telecom.ru/img/logo_channels/tvc_hd.svg" group-title="Undefined" x-list="Rusiya" x-native-name="ТВ Центр",TV Centr
 #EXTALT:https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv
 #EXTALT:https://stitch.teletarget.ru/vintera/tvcsd/index.m3u8
-#EXTALT:http://31.148.5.241/kanal_10/index.m3u8
 #EXTALT:http://ott-cdn.ucom.am/s54/index.m3u8
+#EXTALT:http://185.71.81.6:8080/10/index.m3u8
 https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPRO.ru" tvg-logo="https://i.imgur.com/sbuSefI.png" group-title="Undefined" x-list="Rusiya",TV PRO
 http://rtmp.tvpro-online.ru/hls/ch1.m3u8
@@ -694,8 +665,6 @@ https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8
 #EXTINF:-1 tvg-id="Zvezda.ru" tvg-logo="https://i.imgur.com/4PAcpfM.png" group-title="General" x-list="Rusiya" x-native-name="Звезда",Zvezda
 #EXTALT:https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
 #EXTALT:http://51.158.144.33:2021/zvezda/index.m3u8
-#EXTALT:http://31.148.5.241/kanal_17/index.m3u8
-#EXTALT:http://flussonic.linkintel.ru/zvezda/index.m3u8
 https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:-1 tvg-id="ZvezdaPlus.ru" tvg-logo="https://i.imgur.com/NNmjD9Z.png" group-title="Undefined" x-list="Rusiya" x-native-name="Звезда Плюс",Zvezda Plus HD
 http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8

@@ -1,12 +1,12 @@
-# Kanal hesabatı — 2026-12-24
+# Kanal hesabatı — 2026-12-25
 
-İşləyən: **440** · bu gün işləməyən: **161** · ehtiyat linklər: **181** · bir neçə keyfiyyətdə: **159**
+İşləyən: **430** · bu gün işləməyən: **167** · ehtiyat linklər: **166** · bir neçə keyfiyyətdə: **158**
 
 | Siyahı | İşləyən |
 |---|---|
 | Azərbaycan | 6 |
-| Türkiyə | 161 |
-| Rusiya | 273 |
+| Türkiyə | 162 |
+| Rusiya | 262 |
 
 ## Bu gün işləməyənlər (sabah yenidən yoxlanılacaq)
 
@@ -38,14 +38,25 @@
 - BRIDGE Vostok (Rusiya)
 - Bober (Rusiya)
 - Boks TV (Rusiya)
-- Channel 5 (Rusiya)
 - Che! (Rusiya)
 - Cinema (Rusiya)
+- City Eden AutoGid (Rusiya)
+- City Eden Birma Play (Rusiya)
+- City Eden KinoArt (Rusiya)
+- City Eden KinoAsia (Rusiya)
+- City Eden KinoDok (Rusiya)
+- City Eden KinoDrama (Rusiya)
+- City Eden KinoFantastika (Rusiya)
+- City Eden KinoKomediya (Rusiya)
 - City Eden KinoSemya (Rusiya)
+- City Eden MedZdrav (Rusiya)
+- City Eden Play (Rusiya)
+- City Eden Recepty Gurmana (Rusiya)
+- City Eden Sirtaki TV (Rusiya)
+- City Eden TeleNovella (Rusiya)
 - Detvora+ (Rusiya)
 - DocuBox Russia (Rusiya)
 - Dom kino Premium (Rusiya)
-- Domashniy (Rusiya)
 - Don 24 (Rusiya)
 - English Class (Rusiya)
 - Europa Plus TV (Rusiya)
@@ -87,7 +98,6 @@
 - Nostalgia (Rusiya)
 - O! International (Rusiya)
 - OTR (Rusiya)
-- Okko Futbol (Rusiya)
 - Patriot (Rusiya)
 - Perviy Krymskiy (Rusiya)
 - Poehali! (Rusiya)
@@ -96,11 +106,9 @@
 - RTG TV (Rusiya)
 - RU.TV Kids (Rusiya)
 - RZD TV (Rusiya)
-- Radio 1 (Rusiya)
 - Radio Shanson (Rusiya)
 - Retro (Rusiya)
 - Rodnoe Kino (Rusiya)
-- Rus (Rusiya)
 - Russian Extreme (Rusiya)
 - Russkiy Bestseller (Rusiya)
 - Russkiy Detektiv (Rusiya)
@@ -113,6 +121,7 @@
 - Sarafan (Rusiya)
 - Seven (Rusiya)
 - Simferopol 24 (Rusiya)
+- Sportivnyy (Rusiya)
 - Start Triumf (Rusiya)
 - TERRA (Rusiya)
 - TNT4 (Rusiya)
@@ -141,8 +150,6 @@
 - Zoo TV (Rusiya)
 - alpha Cinema (Rusiya)
 - o2tv (Rusiya)
-- viju History (Rusiya)
-- viju+ Sport (Rusiya)
 - Карусель Ⓢ (Rusiya)
 - Катунь 24 Ⓞ (Rusiya)
 - Матч ТВ Ⓢ (Rusiya)
@@ -162,15 +169,14 @@
 - Bir TV (Türkiyə)
 - DHA (Türkiyə)
 - Disney Jr. (Türkiyə)
-- ETV Manisa (Türkiyə)
 - FX (Türkiyə)
+- Guneydogu TV (Türkiyə)
 - Semerkand TV (Türkiyə)
 - TJK TV 2 (Türkiyə)
 - TRT Belgesel (Türkiyə)
 - TRT Spor (Türkiyə)
 - TRT Spor 2 Ⓖ (Türkiyə)
 - Tele 1 (Türkiyə)
-- Ton TV (Türkiyə)
 
 ## Səsi Android-də çıxmayanlar (səsli link tapılmadı)
 
@@ -187,6 +193,9 @@
 - BBC Earth Turkiye (Türkiyə) · son işləmə: heç vaxt
 - BRIDGE Classic (Rusiya) · son işləmə: 2026-11-22
 - BRIDGE Deluxe (Rusiya) · son işləmə: 2026-11-19
+- BRIDGE RNB (Rusiya) · son işləmə: 2026-11-24
+- BRIDGE Rap (Rusiya) · son işləmə: 2026-11-24
+- BRIDGE Soul (Rusiya) · son işləmə: 2026-11-24
 - BabyTV Turkiye (Türkiyə) · son işləmə: heç vaxt
 - Bursa TV (Türkiyə) · son işləmə: heç vaxt
 - CBC Sport (Azərbaycan) · son işləmə: heç vaxt

@@ -1,22 +1,26 @@
-# Kanal hesabatı — 2026-12-25
+# Kanal hesabatı — 2026-12-26
 
-İşləyən: **430** · bu gün işləməyən: **167** · ehtiyat linklər: **166** · bir neçə keyfiyyətdə: **158**
+İşləyən: **436** · bu gün işləməyən: **170** · ehtiyat linklər: **167** · bir neçə keyfiyyətdə: **158**
 
 | Siyahı | İşləyən |
 |---|---|
-| Azərbaycan | 6 |
+| Azərbaycan | 11 |
 | Türkiyə | 162 |
-| Rusiya | 262 |
+| Rusiya | 263 |
 
 ## Bu gün işləməyənlər (sabah yenidən yoxlanılacaq)
 
+- ARB 24 (Azərbaycan)
 - CBC (Azərbaycan)
 - CBC Sport (Azərbaycan)
+- Dunya TV (Azərbaycan)
+- Ictimai TV (Azərbaycan)
 - KN Music TV (Azərbaycan)
-- Mədəniyyət TV Ⓢ (Azərbaycan)
+- Medeniyyet TV (Azərbaycan)
+- Real TV (Azərbaycan)
+- Ses TV (Azərbaycan)
 - Xezer TV (Azərbaycan)
 - Xəzər Xəbər (Azərbaycan)
-- İctimai TV Ⓢ (Azərbaycan)
 - .sci-fi (Rusiya)
 - 15+ Music (Rusiya)
 - 1HD Music Television (Rusiya)
@@ -53,9 +57,9 @@
 - City Eden Play (Rusiya)
 - City Eden Recepty Gurmana (Rusiya)
 - City Eden Sirtaki TV (Rusiya)
+- City Eden TV (Rusiya)
 - City Eden TeleNovella (Rusiya)
 - Detvora+ (Rusiya)
-- DocuBox Russia (Rusiya)
 - Dom kino Premium (Rusiya)
 - Don 24 (Rusiya)
 - English Class (Rusiya)
@@ -121,7 +125,6 @@
 - Sarafan (Rusiya)
 - Seven (Rusiya)
 - Simferopol 24 (Rusiya)
-- Sportivnyy (Rusiya)
 - Start Triumf (Rusiya)
 - TERRA (Rusiya)
 - TNT4 (Rusiya)
@@ -163,9 +166,7 @@
 - Смотрим: Тайны (Rusiya)
 - Спас Ⓢ (Rusiya)
 - Тольятти 24 (Rusiya)
-- ATV (Türkiyə)
 - Al-Rafidain TV (Türkiyə)
-- BabyTV Turkiye (Türkiyə)
 - Bir TV (Türkiyə)
 - DHA (Türkiyə)
 - Disney Jr. (Türkiyə)
@@ -173,7 +174,9 @@
 - Guneydogu TV (Türkiyə)
 - Semerkand TV (Türkiyə)
 - TJK TV 2 (Türkiyə)
+- TRT 2 (Türkiyə)
 - TRT Belgesel (Türkiyə)
+- TRT Cocuk (Türkiyə)
 - TRT Spor (Türkiyə)
 - TRT Spor 2 Ⓖ (Türkiyə)
 - Tele 1 (Türkiyə)
@@ -192,20 +195,25 @@
 - Amedia Premium (Rusiya) · son işləmə: heç vaxt
 - BBC Earth Turkiye (Türkiyə) · son işləmə: heç vaxt
 - BRIDGE Classic (Rusiya) · son işləmə: 2026-11-22
+- BRIDGE Dance (Rusiya) · son işləmə: 2026-11-25
 - BRIDGE Deluxe (Rusiya) · son işləmə: 2026-11-19
+- BRIDGE Jazz (Rusiya) · son işləmə: 2026-11-25
 - BRIDGE RNB (Rusiya) · son işləmə: 2026-11-24
 - BRIDGE Rap (Rusiya) · son işləmə: 2026-11-24
 - BRIDGE Soul (Rusiya) · son işləmə: 2026-11-24
-- BabyTV Turkiye (Türkiyə) · son işləmə: heç vaxt
+- BRIDGE Symphony (Rusiya) · son işləmə: 2026-11-25
+- BRIDGE Vostok (Rusiya) · son işləmə: 2026-11-25
+- Bober (Rusiya) · son işləmə: 2026-11-25
 - Bursa TV (Türkiyə) · son işləmə: heç vaxt
 - CBC Sport (Azərbaycan) · son işləmə: heç vaxt
 - Cekmekoy TV (Türkiyə) · son işləmə: heç vaxt
 - City Eden KinoSemya (Rusiya) · son işləmə: heç vaxt
 - Detvora+ (Rusiya) · son işləmə: heç vaxt
 - Disney Jr. (Türkiyə) · son işləmə: heç vaxt
-- DocuBox Russia (Rusiya) · son işləmə: heç vaxt
+- Dom kino Premium (Rusiya) · son işləmə: 2026-11-25
 - Don 24 (Rusiya) · son işləmə: heç vaxt
 - English Class (Rusiya) · son işləmə: heç vaxt
+- Europa Plus TV (Rusiya) · son işləmə: 2026-11-25
 - Extreme Sports Channel (Rusiya) · son işləmə: 2026-11-22
 - FAN (Rusiya) · son işləmə: 2026-11-19
 - FX (Türkiyə) · son işləmə: heç vaxt
@@ -214,6 +222,7 @@
 - GZT (Türkiyə) · son işləmə: heç vaxt
 - Gorodskoy telekanal (Rusiya) · son işləmə: heç vaxt
 - Hollywood (Rusiya) · son işləmə: heç vaxt
+- Ictimai TV (Azərbaycan) · son işləmə: heç vaxt
 - India (Rusiya) · son işləmə: 2026-11-22
 - Kanal 33 (Türkiyə) · son işləmə: heç vaxt
 - Kanal 34 (Türkiyə) · son işləmə: heç vaxt
@@ -228,15 +237,18 @@
 - Match! Igra (Rusiya) · son işləmə: 2026-11-19
 - Mezzo Live (Rusiya) · son işləmə: 2026-11-19
 - Millet (Rusiya) · son işləmə: heç vaxt
+- Mini Disco (Rusiya) · son işləmə: 2026-11-25
 - MovieSmart Turk (Türkiyə) · son işləmə: heç vaxt
 - Moya Planeta (Rusiya) · son işləmə: 2026-11-22
 - Mult i muzyka (Rusiya) · son işləmə: 2026-11-19
 - National Geographic Wild (Türkiyə) · son işləmə: heç vaxt
 - National Geographic Wild HD (Rusiya) · son işləmə: 2026-11-22
 - Natural TV (Türkiyə) · son işləmə: heç vaxt
+- O! International (Rusiya) · son işləmə: 2026-11-25
 - Okko Futbol (Rusiya) · son işləmə: 2026-11-17
 - Patriot (Rusiya) · son işləmə: heç vaxt
 - Perviy Krymskiy (Rusiya) · son işləmə: heç vaxt
+- Poehali! (Rusiya) · son işləmə: 2026-11-25
 - Pro Lyubov (Rusiya) · son işləmə: heç vaxt
 - Qaf TV (Türkiyə) · son işləmə: heç vaxt
 - RT Д Русский Ⓖ (Rusiya) · son işləmə: heç vaxt
@@ -247,6 +259,7 @@
 - Russkiy Bestseller (Rusiya) · son işləmə: 2026-11-19
 - Russkiy Detektiv (Rusiya) · son işləmə: 2026-11-19
 - Russkiy Illusion (Rusiya) · son işləmə: heç vaxt
+- Saphire (Rusiya) · son işləmə: 2026-11-25
 - Seven (Rusiya) · son işləmə: heç vaxt
 - Simferopol 24 (Rusiya) · son işləmə: heç vaxt
 - Start Triumf (Rusiya) · son işləmə: heç vaxt
@@ -272,13 +285,13 @@
 - Velvet. Svaty (Rusiya) · son işləmə: heç vaxt
 - Velvet. World Series (Rusiya) · son işləmə: heç vaxt
 - Vera 24 (Rusiya) · son işləmə: heç vaxt
+- Verba (Rusiya) · son işləmə: 2026-11-25
 - Viasat History (Türkiyə) · son işləmə: heç vaxt
 - Vital Drive (Rusiya) · son işləmə: heç vaxt
 - Xəzər Xəbər (Azərbaycan) · son işləmə: heç vaxt
 - Zhivi! (Rusiya) · son işləmə: heç vaxt
 - Zoo TV (Rusiya) · son işləmə: heç vaxt
 - alpha Cinema (Rusiya) · son işləmə: heç vaxt
-- İctimai TV Ⓢ (Azərbaycan) · son işləmə: heç vaxt
 - Карусель Ⓢ (Rusiya) · son işləmə: 2026-11-23
 - Катунь 24 Ⓞ (Rusiya) · son işləmə: heç vaxt
 - Матч ТВ Ⓢ (Rusiya) · son işləmə: heç vaxt

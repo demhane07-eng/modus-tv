@@ -1,12 +1,12 @@
-# Kanal hesabatı — 2026-12-26
+# Kanal hesabatı — 2026-12-27
 
-İşləyən: **436** · bu gün işləməyən: **170** · ehtiyat linklər: **167** · bir neçə keyfiyyətdə: **158**
+İşləyən: **432** · bu gün işləməyən: **177** · ehtiyat linklər: **165** · bir neçə keyfiyyətdə: **156**
 
 | Siyahı | İşləyən |
 |---|---|
-| Azərbaycan | 11 |
-| Türkiyə | 162 |
-| Rusiya | 263 |
+| Azərbaycan | 10 |
+| Türkiyə | 163 |
+| Rusiya | 259 |
 
 ## Bu gün işləməyənlər (sabah yenidən yoxlanılacaq)
 
@@ -19,6 +19,7 @@
 - Medeniyyet TV (Azərbaycan)
 - Real TV (Azərbaycan)
 - Ses TV (Azərbaycan)
+- Space TV (Azərbaycan)
 - Xezer TV (Azərbaycan)
 - Xəzər Xəbər (Azərbaycan)
 - .sci-fi (Rusiya)
@@ -46,6 +47,7 @@
 - Cinema (Rusiya)
 - City Eden AutoGid (Rusiya)
 - City Eden Birma Play (Rusiya)
+- City Eden KinoAction (Rusiya)
 - City Eden KinoArt (Rusiya)
 - City Eden KinoAsia (Rusiya)
 - City Eden KinoDok (Rusiya)
@@ -63,6 +65,7 @@
 - Dom kino Premium (Rusiya)
 - Don 24 (Rusiya)
 - English Class (Rusiya)
+- Eurasia (Rusiya)
 - Europa Plus TV (Rusiya)
 - Evrokino (Rusiya)
 - Extreme Sports Channel (Rusiya)
@@ -79,7 +82,9 @@
 - Kino 24 (Rusiya)
 - KinoSat (Rusiya)
 - Kinopokaz (Rusiya)
+- Klukva TV (Rusiya)
 - Komedia (Rusiya)
+- Kongress TV (Rusiya)
 - Kto est kto (Rusiya)
 - LDPR TV (Rusiya)
 - Legendarnyy 24 (Rusiya)
@@ -171,15 +176,17 @@
 - DHA (Türkiyə)
 - Disney Jr. (Türkiyə)
 - FX (Türkiyə)
+- Finans Turk TV (Türkiyə)
 - Guneydogu TV (Türkiyə)
+- Pati TV (Türkiyə)
 - Semerkand TV (Türkiyə)
 - TJK TV 2 (Türkiyə)
 - TRT 2 (Türkiyə)
 - TRT Belgesel (Türkiyə)
-- TRT Cocuk (Türkiyə)
 - TRT Spor (Türkiyə)
 - TRT Spor 2 Ⓖ (Türkiyə)
 - Tele 1 (Türkiyə)
+- TurkHaber TV (Türkiyə)
 
 ## Səsi Android-də çıxmayanlar (səsli link tapılmadı)
 

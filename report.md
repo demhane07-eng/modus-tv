@@ -1,16 +1,15 @@
-# Kanal hesabatı — 2026-12-27
+# Kanal hesabatı — 2026-12-28
 
-İşləyən: **432** · bu gün işləməyən: **177** · ehtiyat linklər: **165** · bir neçə keyfiyyətdə: **156**
+İşləyən: **428** · bu gün işləməyən: **176** · ehtiyat linklər: **169** · bir neçə keyfiyyətdə: **157**
 
 | Siyahı | İşləyən |
 |---|---|
-| Azərbaycan | 10 |
-| Türkiyə | 163 |
+| Azərbaycan | 13 |
+| Türkiyə | 156 |
 | Rusiya | 259 |
 
 ## Bu gün işləməyənlər (sabah yenidən yoxlanılacaq)
 
-- ARB 24 (Azərbaycan)
 - CBC (Azərbaycan)
 - CBC Sport (Azərbaycan)
 - Dunya TV (Azərbaycan)
@@ -19,7 +18,6 @@
 - Medeniyyet TV (Azərbaycan)
 - Real TV (Azərbaycan)
 - Ses TV (Azərbaycan)
-- Space TV (Azərbaycan)
 - Xezer TV (Azərbaycan)
 - Xəzər Xəbər (Azərbaycan)
 - .sci-fi (Rusiya)
@@ -47,7 +45,6 @@
 - Cinema (Rusiya)
 - City Eden AutoGid (Rusiya)
 - City Eden Birma Play (Rusiya)
-- City Eden KinoAction (Rusiya)
 - City Eden KinoArt (Rusiya)
 - City Eden KinoAsia (Rusiya)
 - City Eden KinoDok (Rusiya)
@@ -65,7 +62,6 @@
 - Dom kino Premium (Rusiya)
 - Don 24 (Rusiya)
 - English Class (Rusiya)
-- Eurasia (Rusiya)
 - Europa Plus TV (Rusiya)
 - Evrokino (Rusiya)
 - Extreme Sports Channel (Rusiya)
@@ -79,12 +75,11 @@
 - India (Rusiya)
 - Istoriya (Rusiya)
 - KHL (Rusiya)
+- Kino 1 (Rusiya)
 - Kino 24 (Rusiya)
 - KinoSat (Rusiya)
 - Kinopokaz (Rusiya)
-- Klukva TV (Rusiya)
 - Komedia (Rusiya)
-- Kongress TV (Rusiya)
 - Kto est kto (Rusiya)
 - LDPR TV (Rusiya)
 - Legendarnyy 24 (Rusiya)
@@ -110,6 +105,7 @@
 - Patriot (Rusiya)
 - Perviy Krymskiy (Rusiya)
 - Poehali! (Rusiya)
+- Pro Business (Rusiya)
 - Pro Lyubov (Rusiya)
 - RT Д Русский Ⓖ (Rusiya)
 - RTG TV (Rusiya)
@@ -130,6 +126,7 @@
 - Sarafan (Rusiya)
 - Seven (Rusiya)
 - Simferopol 24 (Rusiya)
+- Sportivnyy (Rusiya)
 - Start Triumf (Rusiya)
 - TERRA (Rusiya)
 - TNT4 (Rusiya)
@@ -171,22 +168,24 @@
 - Смотрим: Тайны (Rusiya)
 - Спас Ⓢ (Rusiya)
 - Тольятти 24 (Rusiya)
+- A Haber (Türkiyə)
+- A2TV (Türkiyə)
 - Al-Rafidain TV (Türkiyə)
+- BabyTV Turkiye (Türkiyə)
 - Bir TV (Türkiyə)
 - DHA (Türkiyə)
 - Disney Jr. (Türkiyə)
+- Elsharq TV (Türkiyə)
 - FX (Türkiyə)
-- Finans Turk TV (Türkiyə)
 - Guneydogu TV (Türkiyə)
-- Pati TV (Türkiyə)
 - Semerkand TV (Türkiyə)
 - TJK TV 2 (Türkiyə)
 - TRT 2 (Türkiyə)
 - TRT Belgesel (Türkiyə)
+- TRT Genc (Türkiyə)
 - TRT Spor (Türkiyə)
 - TRT Spor 2 Ⓖ (Türkiyə)
 - Tele 1 (Türkiyə)
-- TurkHaber TV (Türkiyə)
 
 ## Səsi Android-də çıxmayanlar (səsli link tapılmadı)
 

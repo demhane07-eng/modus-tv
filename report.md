@@ -1,12 +1,12 @@
-# Kanal hesabatı — 2026-12-28
+# Kanal hesabatı — 2026-12-29
 
-İşləyən: **428** · bu gün işləməyən: **176** · ehtiyat linklər: **169** · bir neçə keyfiyyətdə: **157**
+İşləyən: **437** · bu gün işləməyən: **169** · ehtiyat linklər: **169** · bir neçə keyfiyyətdə: **161**
 
 | Siyahı | İşləyən |
 |---|---|
 | Azərbaycan | 13 |
-| Türkiyə | 156 |
-| Rusiya | 259 |
+| Türkiyə | 161 |
+| Rusiya | 263 |
 
 ## Bu gün işləməyənlər (sabah yenidən yoxlanılacaq)
 
@@ -75,7 +75,6 @@
 - India (Rusiya)
 - Istoriya (Rusiya)
 - KHL (Rusiya)
-- Kino 1 (Rusiya)
 - Kino 24 (Rusiya)
 - KinoSat (Rusiya)
 - Kinopokaz (Rusiya)
@@ -105,7 +104,6 @@
 - Patriot (Rusiya)
 - Perviy Krymskiy (Rusiya)
 - Poehali! (Rusiya)
-- Pro Business (Rusiya)
 - Pro Lyubov (Rusiya)
 - RT Д Русский Ⓖ (Rusiya)
 - RTG TV (Rusiya)
@@ -126,7 +124,6 @@
 - Sarafan (Rusiya)
 - Seven (Rusiya)
 - Simferopol 24 (Rusiya)
-- Sportivnyy (Rusiya)
 - Start Triumf (Rusiya)
 - TERRA (Rusiya)
 - TNT4 (Rusiya)
@@ -168,24 +165,20 @@
 - Смотрим: Тайны (Rusiya)
 - Спас Ⓢ (Rusiya)
 - Тольятти 24 (Rusiya)
-- A Haber (Türkiyə)
-- A2TV (Türkiyə)
+- Якутия 24 (Rusiya)
 - Al-Rafidain TV (Türkiyə)
 - BabyTV Turkiye (Türkiyə)
 - Bir TV (Türkiyə)
 - DHA (Türkiyə)
 - Disney Jr. (Türkiyə)
-- Elsharq TV (Türkiyə)
 - FX (Türkiyə)
 - Guneydogu TV (Türkiyə)
 - Semerkand TV (Türkiyə)
 - TJK TV 2 (Türkiyə)
-- TRT 2 (Türkiyə)
 - TRT Belgesel (Türkiyə)
-- TRT Genc (Türkiyə)
+- TRT Cocuk (Türkiyə)
 - TRT Spor (Türkiyə)
 - TRT Spor 2 Ⓖ (Türkiyə)
-- Tele 1 (Türkiyə)
 
 ## Səsi Android-də çıxmayanlar (səsli link tapılmadı)
 

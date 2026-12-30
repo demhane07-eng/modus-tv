@@ -1,12 +1,12 @@
-# Kanal hesabatı — 2026-12-29
+# Kanal hesabatı — 2026-12-30
 
-İşləyən: **437** · bu gün işləməyən: **169** · ehtiyat linklər: **169** · bir neçə keyfiyyətdə: **161**
+İşləyən: **432** · bu gün işləməyən: **174** · ehtiyat linklər: **168** · bir neçə keyfiyyətdə: **156**
 
 | Siyahı | İşləyən |
 |---|---|
 | Azərbaycan | 13 |
-| Türkiyə | 161 |
-| Rusiya | 263 |
+| Türkiyə | 157 |
+| Rusiya | 262 |
 
 ## Bu gün işləməyənlər (sabah yenidən yoxlanılacaq)
 
@@ -99,6 +99,7 @@
 - National Geographic (Rusiya)
 - National Geographic Wild HD (Rusiya)
 - Nostalgia (Rusiya)
+- Novorossiya TV (Rusiya)
 - O! International (Rusiya)
 - OTR (Rusiya)
 - Patriot (Rusiya)
@@ -135,6 +136,7 @@
 - Tochka TV (Rusiya)
 - Travel+Adventure (Rusiya)
 - Unikum (Rusiya)
+- VIVA Russia (Rusiya)
 - Velvet. European Movies (Rusiya)
 - Velvet. Golden Collection (Rusiya)
 - Velvet. Mentovskiye Serialy (Rusiya)
@@ -165,20 +167,23 @@
 - Смотрим: Тайны (Rusiya)
 - Спас Ⓢ (Rusiya)
 - Тольятти 24 (Rusiya)
-- Якутия 24 (Rusiya)
 - Al-Rafidain TV (Türkiyə)
 - BabyTV Turkiye (Türkiyə)
 - Bir TV (Türkiyə)
+- Cine 5 TV (Türkiyə)
 - DHA (Türkiyə)
 - Disney Jr. (Türkiyə)
 - FX (Türkiyə)
 - Guneydogu TV (Türkiyə)
 - Semerkand TV (Türkiyə)
+- TJK TV (Türkiyə)
 - TJK TV 2 (Türkiyə)
+- TRT 2 (Türkiyə)
 - TRT Belgesel (Türkiyə)
 - TRT Cocuk (Türkiyə)
 - TRT Spor (Türkiyə)
 - TRT Spor 2 Ⓖ (Türkiyə)
+- Tele 1 (Türkiyə)
 
 ## Səsi Android-də çıxmayanlar (səsli link tapılmadı)
 
@@ -213,6 +218,7 @@
 - Don 24 (Rusiya) · son işləmə: heç vaxt
 - English Class (Rusiya) · son işləmə: heç vaxt
 - Europa Plus TV (Rusiya) · son işləmə: 2026-11-25
+- Evrokino (Rusiya) · son işləmə: 2026-11-29
 - Extreme Sports Channel (Rusiya) · son işləmə: 2026-11-22
 - FAN (Rusiya) · son işləmə: 2026-11-19
 - FX (Türkiyə) · son işləmə: heç vaxt
@@ -222,12 +228,15 @@
 - Gorodskoy telekanal (Rusiya) · son işləmə: heç vaxt
 - Hollywood (Rusiya) · son işləmə: heç vaxt
 - Ictimai TV (Azərbaycan) · son işləmə: heç vaxt
+- Illusion+ (Rusiya) · son işləmə: 2026-11-29
 - India (Rusiya) · son işləmə: 2026-11-22
+- KHL (Rusiya) · son işləmə: 2026-11-29
 - Kanal 33 (Türkiyə) · son işləmə: heç vaxt
 - Kanal 34 (Türkiyə) · son işləmə: heç vaxt
 - Kanal Hayat (Türkiyə) · son işləmə: heç vaxt
 - Kino 24 (Rusiya) · son işləmə: heç vaxt
 - KinoSat (Rusiya) · son işləmə: heç vaxt
+- Komedia (Rusiya) · son işləmə: 2026-11-29
 - LDPR TV (Rusiya) · son işləmə: heç vaxt
 - Legendarnyy 24 (Rusiya) · son işləmə: heç vaxt
 - LenTV24 (Rusiya) · son işləmə: heç vaxt
@@ -237,6 +246,7 @@
 - Mezzo Live (Rusiya) · son işləmə: 2026-11-19
 - Millet (Rusiya) · son işləmə: heç vaxt
 - Mini Disco (Rusiya) · son işləmə: 2026-11-25
+- Mir Seriala (Rusiya) · son işləmə: 2026-11-29
 - MovieSmart Turk (Türkiyə) · son işləmə: heç vaxt
 - Moya Planeta (Rusiya) · son işləmə: 2026-11-22
 - Mult i muzyka (Rusiya) · son işləmə: 2026-11-19
@@ -258,6 +268,7 @@
 - Russkiy Bestseller (Rusiya) · son işləmə: 2026-11-19
 - Russkiy Detektiv (Rusiya) · son işləmə: 2026-11-19
 - Russkiy Illusion (Rusiya) · son işləmə: heç vaxt
+- START Air (Rusiya) · son işləmə: 2026-11-29
 - Saphire (Rusiya) · son işləmə: 2026-11-25
 - Seven (Rusiya) · son işləmə: heç vaxt
 - Simferopol 24 (Rusiya) · son işləmə: heç vaxt

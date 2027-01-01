@@ -1,15 +1,16 @@
-# Kanal hesabatı — 2026-12-31
+# Kanal hesabatı — 2027-01-01
 
-İşləyən: **436** · bu gün işləməyən: **171** · ehtiyat linklər: **167** · bir neçə keyfiyyətdə: **157**
+İşləyən: **432** · bu gün işləməyən: **177** · ehtiyat linklər: **169** · bir neçə keyfiyyətdə: **154**
 
 | Siyahı | İşləyən |
 |---|---|
-| Azərbaycan | 13 |
-| Türkiyə | 158 |
-| Rusiya | 265 |
+| Azərbaycan | 12 |
+| Türkiyə | 161 |
+| Rusiya | 259 |
 
 ## Bu gün işləməyənlər (sabah yenidən yoxlanılacaq)
 
+- Baku.TV (Azərbaycan)
 - CBC (Azərbaycan)
 - CBC Sport (Azərbaycan)
 - Dunya TV (Azərbaycan)
@@ -28,6 +29,7 @@
 - Amedia Hit (Rusiya)
 - Amedia Premium (Rusiya)
 - Ani (Rusiya)
+- Astrahan 24 (Rusiya)
 - Auto Plus (Rusiya)
 - BRIDGE Classic (Rusiya)
 - BRIDGE Dance (Rusiya)
@@ -39,18 +41,23 @@
 - BRIDGE Soul (Rusiya)
 - BRIDGE Symphony (Rusiya)
 - BRIDGE Vostok (Rusiya)
+- BST (Rusiya)
 - Bober (Rusiya)
 - Boks TV (Rusiya)
 - Che! (Rusiya)
 - Cinema (Rusiya)
 - City Eden AutoGid (Rusiya)
 - City Eden Birma Play (Rusiya)
+- City Eden KinoAction (Rusiya)
 - City Eden KinoArt (Rusiya)
 - City Eden KinoAsia (Rusiya)
+- City Eden KinoDetektiv (Rusiya)
 - City Eden KinoDok (Rusiya)
 - City Eden KinoDrama (Rusiya)
 - City Eden KinoFantastika (Rusiya)
+- City Eden KinoKlassika (Rusiya)
 - City Eden KinoKomediya (Rusiya)
+- City Eden KinoMistika (Rusiya)
 - City Eden KinoSemya (Rusiya)
 - City Eden MedZdrav (Rusiya)
 - City Eden Play (Rusiya)
@@ -134,7 +141,6 @@
 - Tochka TV (Rusiya)
 - Travel+Adventure (Rusiya)
 - Unikum (Rusiya)
-- VIVA Russia (Rusiya)
 - Velvet. European Movies (Rusiya)
 - Velvet. Golden Collection (Rusiya)
 - Velvet. Mentovskiye Serialy (Rusiya)
@@ -152,6 +158,7 @@
 - Zoo TV (Rusiya)
 - alpha Cinema (Rusiya)
 - o2tv (Rusiya)
+- Астрахан 24 (Rusiya)
 - Карусель Ⓢ (Rusiya)
 - Катунь 24 Ⓞ (Rusiya)
 - Матч ТВ Ⓢ (Rusiya)
@@ -165,19 +172,18 @@
 - Смотрим: Тайны (Rusiya)
 - Спас Ⓢ (Rusiya)
 - Тольятти 24 (Rusiya)
-- ATV (Türkiyə)
+- Якутия 24 (Rusiya)
 - Al-Rafidain TV (Türkiyə)
 - BabyTV Turkiye (Türkiyə)
 - Bir TV (Türkiyə)
-- DHA (Türkiyə)
 - Disney Jr. (Türkiyə)
+- Elsharq TV (Türkiyə)
 - FX (Türkiyə)
 - Guneydogu TV (Türkiyə)
 - TJK TV (Türkiyə)
 - TJK TV 2 (Türkiyə)
-- TRT 2 (Türkiyə)
 - TRT Belgesel (Türkiyə)
-- TRT Cocuk (Türkiyə)
+- TRT Genc (Türkiyə)
 - TRT Spor (Türkiyə)
 - TRT Spor 2 Ⓖ (Türkiyə)
 - Tele 1 (Türkiyə)
@@ -196,7 +202,6 @@
 - Amedia Hit (Rusiya) · son işləmə: 2026-11-19
 - Amedia Premium (Rusiya) · son işləmə: heç vaxt
 - Ani (Rusiya) · son işləmə: 2026-11-30
-- BBC Earth Turkiye (Türkiyə) · son işləmə: heç vaxt
 - BRIDGE Classic (Rusiya) · son işləmə: 2026-11-22
 - BRIDGE Dance (Rusiya) · son işləmə: 2026-11-25
 - BRIDGE Deluxe (Rusiya) · son işləmə: 2026-11-19

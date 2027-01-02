@@ -1,16 +1,15 @@
-# Kanal hesabatı — 2027-01-01
+# Kanal hesabatı — 2027-01-02
 
-İşləyən: **432** · bu gün işləməyən: **177** · ehtiyat linklər: **169** · bir neçə keyfiyyətdə: **154**
+İşləyən: **436** · bu gün işləməyən: **175** · ehtiyat linklər: **172** · bir neçə keyfiyyətdə: **161**
 
 | Siyahı | İşləyən |
 |---|---|
-| Azərbaycan | 12 |
-| Türkiyə | 161 |
-| Rusiya | 259 |
+| Azərbaycan | 13 |
+| Türkiyə | 165 |
+| Rusiya | 258 |
 
 ## Bu gün işləməyənlər (sabah yenidən yoxlanılacaq)
 
-- Baku.TV (Azərbaycan)
 - CBC (Azərbaycan)
 - CBC Sport (Azərbaycan)
 - Dunya TV (Azərbaycan)
@@ -25,6 +24,7 @@
 - 15+ Music (Rusiya)
 - 1HD Music Television (Rusiya)
 - 365 days TV (Rusiya)
+- 6 TV Gorlovka (Rusiya)
 - Afontovo (Rusiya)
 - Amedia Hit (Rusiya)
 - Amedia Premium (Rusiya)
@@ -41,13 +41,14 @@
 - BRIDGE Soul (Rusiya)
 - BRIDGE Symphony (Rusiya)
 - BRIDGE Vostok (Rusiya)
-- BST (Rusiya)
 - Bober (Rusiya)
 - Boks TV (Rusiya)
+- Channel 10 (Rusiya)
 - Che! (Rusiya)
 - Cinema (Rusiya)
 - City Eden AutoGid (Rusiya)
 - City Eden Birma Play (Rusiya)
+- City Eden Classic Music (Rusiya)
 - City Eden KinoAction (Rusiya)
 - City Eden KinoArt (Rusiya)
 - City Eden KinoAsia (Rusiya)
@@ -102,7 +103,6 @@
 - Mult (Rusiya)
 - Mult i muzyka (Rusiya)
 - Muzyka Pervogo (Rusiya)
-- National Geographic (Rusiya)
 - National Geographic Wild HD (Rusiya)
 - Nostalgia (Rusiya)
 - O! International (Rusiya)
@@ -172,21 +172,19 @@
 - Смотрим: Тайны (Rusiya)
 - Спас Ⓢ (Rusiya)
 - Тольятти 24 (Rusiya)
-- Якутия 24 (Rusiya)
 - Al-Rafidain TV (Türkiyə)
 - BabyTV Turkiye (Türkiyə)
 - Bir TV (Türkiyə)
+- DHA (Türkiyə)
 - Disney Jr. (Türkiyə)
-- Elsharq TV (Türkiyə)
 - FX (Türkiyə)
-- Guneydogu TV (Türkiyə)
 - TJK TV (Türkiyə)
 - TJK TV 2 (Türkiyə)
 - TRT Belgesel (Türkiyə)
-- TRT Genc (Türkiyə)
 - TRT Spor (Türkiyə)
 - TRT Spor 2 Ⓖ (Türkiyə)
 - Tele 1 (Türkiyə)
+- Thaqalayn TV (Türkiyə)
 
 ## Səsi Android-də çıxmayanlar (səsli link tapılmadı)
 
@@ -262,7 +260,6 @@
 - Moya Planeta (Rusiya) · son işləmə: 2026-11-22
 - Mult i muzyka (Rusiya) · son işləmə: 2026-11-19
 - National Geographic (Rusiya) · son işləmə: 2026-11-30
-- National Geographic Wild (Türkiyə) · son işləmə: heç vaxt
 - National Geographic Wild HD (Rusiya) · son işləmə: 2026-11-22
 - Natural TV (Türkiyə) · son işləmə: heç vaxt
 - Nostalgia (Rusiya) · son işləmə: 2026-11-30
